@@ -302,27 +302,29 @@
       <p>The App, its 10-stage progression system, cognitive symptom descriptors, timers, and digital metrics are provided solely for personal entertainment, digital well-being awareness, and gamified habit tracking. <strong>No content within the App or Site constitutes medical, clinical, psychological, psychiatric, neurological, or addiction therapy advice.</strong></p>
       <p>You acknowledge and agree that your digital habits, mental health, and screen time management remain solely your own responsibility. RamaScript expressly disclaims any liability for decisions or actions made based on the App's stages or metrics.</p>
 
-      <h2>3. Android AccessibilityService API Disclosure</h2>
-      <p>To detect short-form video consumption automatically without requiring root permissions, Brain Rot Meter requires the Android <code>AccessibilityService</code> permission.</p>
+      <h2>3. Android AccessibilityService &amp; Optional Usage Access Disclosure</h2>
+      <p>To count short-form videos and enforce optional user-configured App Lock limits without requiring root permissions, Brain Rot Meter uses Android <code>AccessibilityService</code> and optional <code>PACKAGE_USAGE_STATS</code> (Usage Access):</p>
       <ul>
-        <li><strong>Strict Purpose:</strong> The AccessibilityService is utilized exclusively to inspect window transition events and vertical scroll gestures inside supported video applications (specifically Instagram Reels and YouTube Shorts) to detect when a new short-form video has been swiped into view.</li>
-        <li><strong>No Personal Data Captured:</strong> The service does NOT read, capture, monitor, log, or transmit personal messages, keystrokes, passwords, usernames, account credentials, payment card numbers, contact lists, photos, microphone audio, camera streams, or video content.</li>
-        <li><strong>On-Device Only:</strong> Event recognition heuristics run strictly inside the local device sandbox. Raw accessibility event data is discarded immediately after incrementing the local numeric counter.</li>
-        <li><strong>Voluntary &amp; Revocable:</strong> Enabling AccessibilityService is entirely voluntary. You may disable or revoke this permission at any moment via your device's <em>Android Settings &rarr; Accessibility &rarr; Brain Rot Meter</em>.</li>
+        <li><strong>Reel &amp; Short Counting:</strong> Inspects visible viewer containers and vertical scroll gestures inside Instagram Reels and YouTube Shorts.</li>
+        <li><strong>Optional App Lock Enforcement:</strong> Detects when a user-enabled protected app enters the foreground so the chosen daily limit overlay can be displayed.</li>
+        <li><strong>Optional Usage Access:</strong> Reads foreground usage events strictly on-device since local midnight to power the Screen Time Today card, searchable all-apps list, and accurate minute-based App Lock limits.</li>
+        <li><strong>No Personal Data Captured:</strong> NEVER reads, captures, logs, or transmits personal messages, DMs, keystrokes, passwords, OTPs, payment forms, contacts, photos, microphone audio, camera streams, or video content.</li>
+        <li><strong>Voluntary &amp; Revocable:</strong> Both permissions can be revoked anytime via Android Settings.</li>
       </ul>
 
       <h2>4. Data Storage &amp; Processing (Local-First Architecture)</h2>
-      <p>All core counters, platform breakdowns (Instagram vs YouTube), daily historical logs, and stage calculations are saved exclusively to your device's private application storage (native Android SQLite database <code>brainrot_counts.db</code> and local SharedPreferences). In Guest Mode, this data remains strictly on your device and is never uploaded to our servers.</p>
+      <p>All core counters, platform breakdowns (Instagram vs YouTube), daily historical logs, App Lock rules, and stage calculations are saved exclusively to your device's private application storage (native Android SQLite database <code>brainrot_counts.db</code> and local SharedPreferences). In Guest Mode, this data remains strictly on your device and is never uploaded to our servers.</p>
 
-      <h2>5. Optional Cloud Leaderboard &amp; Authentication (Friends Sync)</h2>
-      <p>If you choose to sign in (via Email/Password or Google Sign-In using <strong>Firebase Authentication</strong>) to unlock the optional <strong>Friends Leaderboard</strong>, the App synchronizes minimal account and leaderboard data with Google Cloud Firestore:</p>
+      <h2>5. Optional Cloud Leaderboard, Chat &amp; Push Notifications</h2>
+      <p>If you choose to sign in (via Email/Password or Google Sign-In using <strong>Firebase Authentication</strong>) to unlock the optional <strong>Friends Leaderboard</strong>, the App synchronizes minimal account, social, and notification data with Google Cloud Firestore and Firebase Cloud Messaging (FCM):</p>
       <ul>
         <li>Your Firebase authentication identifier, display name, and account email (for sign-in/verification only, never shown publicly or sold).</li>
         <li>A randomly generated 6-character alphanumeric friend code.</li>
-        <li>Your daily reel count, platform split, and calculated brain stage (Stages 1 through 10).</li>
-        <li>A timestamp of last activity.</li>
+        <li>Your daily reel count, platform split, brain stage (Stages 1 through 10), and live watching presence indicator.</li>
+        <li>Optional Reality Check chat messages exchanged between connected friends (capped to the latest 25 messages per friendship) and per-friend "Notify When Watching" alert preference.</li>
+        <li>Your device FCM push token so friend messages and opt-in watching alerts can be delivered via our push relay when the overlay pill is inactive.</li>
       </ul>
-      <p><strong>No sensitive tracking data:</strong> We do NOT collect phone numbers, contacts, GPS location, or video content. We also use <strong>Firebase Crashlytics</strong> solely to diagnose crashes and improve stability. You can use Guest Mode to stay completely local, or sign out/disconnect at any time.</p>
+      <p><strong>Analytics &amp; Diagnostics:</strong> We use <strong>Firebase Analytics</strong>, <strong>Play Install Referrer</strong> (UTM attribution), and <strong>Firebase Crashlytics</strong> solely to understand aggregate feature usage, measure campaign referrals, and fix crashes. We do NOT collect phone numbers, contacts, GPS location, or video content. You can use Guest Mode to stay completely local, or sign out/disconnect at any time.</p>
 
       <h2>6. No Sale or Monetization of User Data</h2>
       <p>RamaScript does not sell, rent, monetize, trade, or transfer your usage statistics or scroll records to third-party data brokers, advertising networks, or marketing companies. We believe your digital habit data belongs solely to you.</p>

@@ -4,7 +4,7 @@
 
 [![Get it on Google Play](https://img.shields.io/badge/Google_Play-Download_Free-F59E0B?style=for-the-badge&logo=google-play&logoColor=black)](https://play.google.com/store/apps/details?id=com.ramascript.brainrotmeter)
 [![Website](https://img.shields.io/badge/Website-ramascript.com%2Fbrain--rot--meter-060608?style=for-the-badge)](https://ramascript.com/brain-rot-meter/)
-[![Guides](https://img.shields.io/badge/Blog-50_Guides-22C55E?style=for-the-badge)](https://ramascript.com/brain-rot-meter/blog/)
+[![Guides](https://img.shields.io/badge/Blog-56_Guides-22C55E?style=for-the-badge)](https://ramascript.com/brain-rot-meter/blog/)
 
 > Built by [Ramanand Kumar (RamaScript)](https://github.com/ramascript) · Free · Zero Ads · Local-First SQLite · Android 8.0+ · v2.0.3
 
@@ -40,6 +40,9 @@ Standard screen-time dashboards only report total elapsed minutes after the dama
 
 ## Free Tools & Landing Pages
 
+- **App Lock & 6 Unlock Modes:** https://ramascript.com/brain-rot-meter/app-lock-reels-limits/
+- **Friends Leaderboard & Live Alerts:** https://ramascript.com/brain-rot-meter/friends-accountability/
+- **Screen Time Tracker (UsageEvents):** https://ramascript.com/brain-rot-meter/screen-time-tracker/
 - **Interactive Brain Rot Calculator:** https://ramascript.com/brain-rot-meter/brain-rot-calculator/
 - **All 10 Brain Rot Stages:** https://ramascript.com/brain-rot-meter/stages/
 - **Instagram Reels Counter (Android):** https://ramascript.com/brain-rot-meter/reel-counter-android/
@@ -51,9 +54,9 @@ Standard screen-time dashboards only report total elapsed minutes after the dama
 - **Hindi Page (हिंदी):** https://ramascript.com/brain-rot-meter/hi/
 - **About & Changelog:** https://ramascript.com/brain-rot-meter/about/ · https://ramascript.com/brain-rot-meter/changelog/
 
-## Knowledge Base (50 Free Guides)
+## Knowledge Base (56 Free Guides)
 
-Explore **50 practical guides** on counting Reels & Shorts, brain rot psychology, stopping doomscrolling, student focus, friend accountability, and Android privacy:
+Explore **56 practical guides** on counting Reels & Shorts, brain rot psychology, stopping doomscrolling, student focus, friend accountability, and Android privacy:
 
 - **Hub:** https://ramascript.com/brain-rot-meter/blog/
 - **How to Count Instagram Reels:** https://ramascript.com/brain-rot-meter/blog/how-to-count-instagram-reels-watched/

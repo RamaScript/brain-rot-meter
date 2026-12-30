@@ -4,9 +4,57 @@
     <title>Brain Rot Meter Blog</title>
     <link>https://ramascript.com/brain-rot-meter/blog/</link>
     <atom:link href="https://ramascript.com/brain-rot-meter/blog/feed.xml" rel="self" type="application/rss+xml" />
-    <description>50 practical guides on counting Instagram Reels &amp; YouTube Shorts, brain rot science, stopping doomscrolling, and Android privacy.</description>
+    <description>56 practical guides on counting Instagram Reels &amp; YouTube Shorts, brain rot science, stopping doomscrolling, and Android privacy.</description>
     <language>en-us</language>
     <lastBuildDate>Wed, 30 Dec 2026 13:30:00 +0530</lastBuildDate>
+    <item>
+      <title>Breathing Pause vs. Type Intention vs. Cooldown Wait: Pick Your Lock Mode</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/type-intention-breathing-pause-app-blocker/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/type-intention-breathing-pause-app-blocker/</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Stop Doomscrolling</category>
+      <description>Compare calm mindful app-lock challenges — 30s guided breathing, typing an intention with paste disabled, and 30s cooldown waits — to curb mindless opens.</description>
+    </item>
+    <item>
+      <title>Why Replaying Android UsageEvents Beats Inaccurate Daily Screen-Time Buckets</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/track-android-screen-time-accurately-usage-events/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/track-android-screen-time-accurately-usage-events/</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Engineering &amp; Privacy</category>
+      <description>Technical deep dive into why queryAndAggregateUsageStats often leaks yesterday&#x27;s minutes — and how Brain Rot Meter replays UsageEvents strictly from local midnight.</description>
+    </item>
+    <item>
+      <title>Why Playing Snake (Score 15) Beats Instant &#x27;Skip Limit&#x27; Buttons</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/snake-game-unlock-friction-stop-scrolling/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/snake-game-unlock-friction-stop-scrolling/</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Stop Doomscrolling</category>
+      <description>Inside Brain Rot Meter&#x27;s most memorable unlock mode: hit score 15 in classic wrap-around Snake to earn 5 extra minutes on a locked app.</description>
+    </item>
+    <item>
+      <title>Hard Lock Until Midnight vs. Soft Friction Limits: What Actually Works?</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/hard-lock-vs-soft-friction-app-limits/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/hard-lock-vs-soft-friction-app-limits/</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Stop Doomscrolling</category>
+      <description>Should you strictly lock Instagram until midnight or allow mindful 5-minute challenge unlocks? Use this decision guide based on your daily habit stage.</description>
+    </item>
+    <item>
+      <title>Reality Check Messages: How a Friend Ping Stops a Reel Spiral Live</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/friend-reality-check-messages-floating-pill/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/friend-reality-check-messages-floating-pill/</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Accountability</category>
+      <description>See how Brain Rot Meter&#x27;s Friend Detail chat, &#x27;Notify When Watching&#x27; bell alerts, and floating water-drop pill messages interrupt doomscrolling in real time.</description>
+    </item>
+    <item>
+      <title>How a Math Challenge App Lock Breaks Autopilot Doomscrolling</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/app-lock-with-math-challenge-android/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/app-lock-with-math-challenge-android/</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Stop Doomscrolling</category>
+      <description>Replace instant &#x27;Ignore Limit&#x27; taps with 3 quick math problems before unlocking Instagram or YouTube. Learn why small mental friction kills reflex scrolling.</description>
+    </item>
     <item>
       <title>How to Stop Mindlessly Scrolling Instagram Reels (Without Deleting IG)</title>
       <link>https://ramascript.com/brain-rot-meter/blog/how-to-stop-scrolling-instagram-reels/</link>

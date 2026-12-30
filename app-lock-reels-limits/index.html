@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>App Lock for Instagram Reels &amp; Daily Limits (6 Unlock Modes)</title>
+  <meta name="description" content="Lock Instagram, YouTube Shorts, or any Android app by daily Reel or time limits. 6 unlock modes: Hard Lock, Math, Snake Game, Breathing, Type Intention &amp; Cooldown." />
+  <meta name="author" content="Ramanand Kumar (RamaScript)" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="theme-color" content="#060608" />
+  <link rel="canonical" href="https://ramascript.com/brain-rot-meter/app-lock-reels-limits/" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="alternate" type="application/rss+xml" title="Brain Rot Meter Blog RSS" href="../blog/feed.xml" />
+  <link rel="help" type="text/plain" href="../llms.txt" title="LLM Context Index" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Brain Rot Meter" />
+  <meta property="og:url" content="https://ramascript.com/brain-rot-meter/app-lock-reels-limits/" />
+  <meta property="og:title" content="App Lock for Instagram Reels &amp; Daily Limits (6 Unlock Modes)" />
+  <meta property="og:description" content="Lock Instagram, YouTube Shorts, or any Android app by daily Reel or time limits. 6 unlock modes: Hard Lock, Math, Snake Game, Breathing, Type Intention &amp; Cooldown." />
+  <meta property="og:image" content="https://ramascript.com/brain-rot-meter/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="App Lock for Instagram Reels &amp; Daily Limits (6 Unlock Modes)" />
+  <meta name="twitter:description" content="Lock Instagram, YouTube Shorts, or any Android app by daily Reel or time limits. 6 unlock modes: Hard Lock, Math, Snake Game, Breathing, Type Intention &amp; Cooldown." />
+  <meta name="twitter:image" content="https://ramascript.com/brain-rot-meter/og-image.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="../blog/blog.css" />
+  <style>
+    .pillar-hero { max-width: 1080px; margin: 0 auto; padding: 8rem 2rem 3rem; text-align: center; position: relative; z-index: 1; }
+    .pillar-hero h1 { font-family: var(--font-display); font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 800; line-height: 1.09; letter-spacing: -0.03em; color: var(--text-primary); margin-bottom: 1rem; }
+    .pillar-hero p { max-width: 720px; margin: 0 auto 1.8rem; color: var(--text-muted); font-size: 1.08rem; }
+    .pillar-cta-row { display: flex; flex-wrap: wrap; gap: 0.9rem; justify-content: center; }
+    .pillar-wrap { max-width: 1080px; margin: 0 auto; padding: 1.5rem 2rem 4.5rem; position: relative; z-index: 1; }
+    .pillar-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.35rem; margin: 2rem 0; }
+    .pillar-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.5rem; }
+    .pillar-card h3 { font-family: var(--font-display); font-size: 1.15rem; color: var(--text-primary); margin-bottom: 0.5rem; }
+    .pillar-card p { font-size: 0.92rem; color: var(--text-muted); line-height: 1.58; }
+    .pillar-section-title { font-family: var(--font-display); font-size: clamp(1.65rem, 3vw, 2.2rem); font-weight: 800; color: var(--text-primary); margin: 2.75rem 0 0.85rem; }
+    .pillar-lead { color: var(--text-muted); font-size: 1rem; max-width: 740px; margin-bottom: 1.4rem; line-height: 1.65; }
+    .stage-grid-full { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.35rem; margin-top: 1.5rem; }
+    .stage-full-card { display: flex; gap: 1.25rem; align-items: center; background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.35rem; scroll-margin-top: 90px; }
+    .stage-full-card img { width: 96px; height: 72px; object-fit: contain; flex-shrink: 0; }
+    .stage-full-meta { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.25rem; }
+    .stage-full-card h2 { font-family: var(--font-display); font-size: 1.25rem; color: var(--text-primary); margin-bottom: 0.3rem; }
+    .stage-full-card p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 0.3rem; }
+    .stage-full-time { font-family: var(--font-mono); font-size: 0.74rem; color: var(--accent-light); }
+    @media (max-width: 900px) { .pillar-grid, .stage-grid-full { grid-template-columns: 1fr; } }
+    @media (max-width: 640px) { .pillar-hero { padding: 6.5rem 1.25rem 2rem; } .pillar-wrap { padding: 1rem 1.25rem 3.5rem; } .stage-full-card { flex-direction: column; text-align: center; } }
+    
+  </style>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Brain Rot Meter — App Lock & Daily Reel Limits for Android",
+      "operatingSystem": "Android 8.0+",
+      "softwareVersion": "2.0.3",
+      "applicationCategory": "HealthApplication",
+      "url": "https://ramascript.com/brain-rot-meter/app-lock-reels-limits/",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.ramascript.brainrotmeter",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Daily Reel Limits for Instagram Reels & YouTube Shorts",
+        "Daily Time Limits for Any Installed Android App",
+        "Hard Lock Until Midnight",
+        "Math Challenge (3 Add/Subtract Questions)",
+        "Snake Game Unlock (Score 15)",
+        "30s Guided Breathing Pause",
+        "Paste-Blocked Type Intention Challenge",
+        "30s Cooldown Wait Countdown",
+        "1 Instant 5-Minute Snooze Per App Per Day",
+        "Custom Focus Reminder Message Per App"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I lock Instagram, YouTube, AND other apps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Set daily Reel limits for Instagram Reels and YouTube Shorts, plus daily minute limits on any launchable Android app installed on your phone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the 6 limit-hit actions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hard Lock (locked until midnight), Math Challenge (solve 3 add/subtract problems), Snake Game (score 15), Breathing Pause (30s guided cycle), Type Intention (paste-blocked mindful sentence), and Cooldown Wait (30s countdown)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I get a daily emergency snooze?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — every non-Hard Lock rule includes 1 instant 5-minute snooze per app per day. Completing a challenge earns a separate 5-minute snooze."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ramascript.com/brain-rot-meter/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "App Lock & Daily Limits",
+          "item": "https://ramascript.com/brain-rot-meter/app-lock-reels-limits/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden;" aria-hidden="true">
+  <defs>
+    <symbol id="hgi-user-group" viewBox="0 0 24 24">
+      <circle cx="12" cy="7" r="3" />
+      <path d="M6.5 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5" stroke-linecap="round" />
+      <circle cx="5" cy="8.5" r="2" />
+      <path d="M2.5 17.5c0-1.8 1.3-3.2 3-3.5" stroke-linecap="round" />
+      <circle cx="19" cy="8.5" r="2" />
+      <path d="M18.5 14c1.7.3 3 1.7 3 3.5" stroke-linecap="round" />
+    </symbol>
+    <symbol id="hgi-download" viewBox="0 0 24 24">
+      <path d="M12 3v12M7 10l5 5 5-5M4 17v2a2 2 0 002 2h16a2 2 0 002-2v-2" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="hgi-google-play" viewBox="0 0 24 24">
+      <path d="M5 3.5L19 12L5 20.5V3.5Z" stroke-linejoin="round" />
+      <path d="M5 3.5L14 12M5 20.5L14 12" />
+    </symbol>
+  </defs>
+</svg>
+<div class="bg-ambient" aria-hidden="true">
+  <div class="ambient-orb orb-1"></div>
+  <div class="ambient-orb orb-2"></div>
+</div>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">
+      <img src="../assets/logo.webp" alt="Brain Rot Meter" class="nav-logo-img" width="36" height="36" />
+      <span class="nav-logo-text">Brain Rot Meter</span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../brain-rot-calculator/">Calculator</a></li>
+      <li><a href="../stages/">10 Stages</a></li>
+      <li><a href="../reel-counter-android/">Reels</a></li>
+      <li><a href="../youtube-shorts-tracker/">Shorts</a></li>
+      <li><a href="../blog/">Blog</a></li>
+      <li>
+        <a href="../connect.html" class="nav-link-connect">
+          <svg class="hgi hgi-sm" viewBox="0 0 24 24"><use href="#hgi-user-group"></use></svg>
+          <span>Friends</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://play.google.com/store/apps/details?id=com.ramascript.brainrotmeter" target="_blank" rel="noopener noreferrer" class="nav-cta">
+          <svg class="hgi hgi-sm" viewBox="0 0 24 24"><use href="#hgi-download"></use></svg>
+          <span>Get Free App</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+
+<header class="pillar-hero">
+  <span class="section-tag">App Lock &amp; Limits · 6 Unlock Modes</span>
+  <h1>Smart <span class="accent">App Lock</span> &amp; Daily Reel Limits</h1>
+  <p>Set daily Reel limits for Instagram &amp; YouTube Shorts or screen-time limits for <strong>any Android app</strong> — then choose how tough the unlock should be when you hit your cap.</p>
+  <div class="pillar-cta-row">
+    <a href="https://play.google.com/store/apps/details?id=com.ramascript.brainrotmeter&referrer=utm_source%3Dapp_lock_page" target="_blank" rel="noopener noreferrer" class="btn-primary btn-large">Get Free on Google Play</a>
+    <a href="../screen-time-tracker/" class="btn-secondary btn-large">See Screen Time Tracker</a>
+  </div>
+</header>
+<main class="pillar-wrap">
+  <h2 class="pillar-section-title">Choose From 6 Limit-Hit Unlock Modes</h2>
+  <div class="pillar-grid">
+    <div class="pillar-card"><h3>1. Hard Lock</h3><p>Zero unlock challenges and zero snooze. Stays strictly locked until the midnight reset.</p></div>
+    <div class="pillar-card"><h3>2. Math Challenge</h3><p>Solve 3 quick addition/subtraction questions on a built-in keypad to earn 5 minutes.</p></div>
+    <div class="pillar-card"><h3>3. Snake Game</h3><p>Score at least 15 on a wrap-around 16×16 Snake grid (swipe or D-pad) to unlock 5 minutes.</p></div>
+    <div class="pillar-card"><h3>4. Breathing Pause</h3><p>Complete 30 seconds of guided inhale, hold, and exhale cycles. Leaving resets the timer.</p></div>
+    <div class="pillar-card"><h3>5. Type Intention</h3><p>Type <em>"I am consciously taking 5 more minutes"</em> manually — paste is disabled.</p></div>
+    <div class="pillar-card"><h3>6. Cooldown Wait</h3><p>Wait calmly on screen for a 30-second countdown. Leaving resets the clock to zero.</p></div>
+  </div>
+  <div class="callout-tip"><strong>Plus 1 daily instant snooze:</strong> For all 5 soft-friction modes, each app gets <strong>1 instant 5-minute snooze per day</strong> — and editing limits never resets your daily snooze quota.</div>
+  <div class="pillar-grid">
+    <a href="../blog/app-lock-with-math-challenge-android/" class="home-guide-card"><span class="home-guide-tag">Guide</span><h3>Math Challenge App Lock</h3><p>Why 3 problems break autopilot taps.</p><span class="home-guide-link">Read →</span></a>
+    <a href="../blog/snake-game-unlock-friction-stop-scrolling/" class="home-guide-card"><span class="home-guide-tag">Guide</span><h3>Snake Game Unlock (Score 15)</h3><p>Active skill friction vs. passive scrolling.</p><span class="home-guide-link">Read →</span></a>
+    <a href="../blog/hard-lock-vs-soft-friction-app-limits/" class="home-guide-card"><span class="home-guide-tag">Strategy</span><h3>Hard Lock vs. Soft Friction</h3><p>Pick the right lock mode per app.</p><span class="home-guide-link">Read →</span></a>
+  </div>
+  <section class="article-faq" id="faq"><h2>App Lock FAQs</h2><details><summary>Can I lock Instagram, YouTube, AND other apps?</summary><p>Yes. Set daily Reel limits for Instagram Reels and YouTube Shorts, plus daily minute limits on any launchable Android app installed on your phone.</p></details>
+<details><summary>What are the 6 limit-hit actions?</summary><p>Hard Lock (locked until midnight), Math Challenge (solve 3 add/subtract problems), Snake Game (score 15), Breathing Pause (30s guided cycle), Type Intention (paste-blocked mindful sentence), and Cooldown Wait (30s countdown).</p></details>
+<details><summary>Do I get a daily emergency snooze?</summary><p>Yes — every non-Hard Lock rule includes 1 instant 5-minute snooze per app per day. Completing a challenge earns a separate 5-minute snooze.</p></details></section>
+</main>
+
+
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-brand">
+      <img src="../assets/logo.webp" alt="Brain Rot Meter" class="footer-logo-img" width="26" height="26" loading="lazy" decoding="async" />
+      <span>Brain Rot Meter</span>
+    </div>
+    <p class="footer-tagline">Count Every Reel. Watch Your Brain Rot.</p>
+    <nav class="footer-nav">
+      <a href="../index.html">Home</a>
+      <a href="../brain-rot-calculator/">Calculator</a>
+      <a href="../stages/">10 Stages</a>
+      <a href="../reel-counter-android/">Reels Counter</a>
+      <a href="../youtube-shorts-tracker/">Shorts Tracker</a>
+      <a href="../stop-doomscrolling/">Stop Doomscrolling</a>
+      <a href="../blog/">Blog (50 Guides)</a>
+      <a href="../connect.html">Connect Friend</a>
+      <a href="../privacy.html">Privacy &amp; Terms</a>
+      <a href="../llms.txt">llms.txt</a>
+    </nav>
+    <div class="footer-meta">
+      <span>v2.0.3</span>
+      <span>•</span>
+      <span>© 2026 Brain Rot Meter · Built by <a href="https://github.com/ramascript" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600;">Ramanand Kumar (RamaScript)</a></span>
+      <span>•</span>
+      <span>All rights reserved</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function() {
+  const toggle = document.getElementById('nav-toggle');
+  const links = document.getElementById('nav-links');
+  if (toggle && links) {
+    toggle.addEventListener('click', () => links.classList.toggle('open'));
+  }
+  const nav = document.getElementById('navbar');
+  window.addEventListener('scroll', () => nav && nav.classList.toggle('scrolled', window.scrollY > 30), { passive: true });
+})();
+
+</script>
+</body>
+</html>

@@ -20,6 +20,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ramascript.com/brain-rot-meter/" />
   </url>
   <url>
+    <loc>https://ramascript.com/brain-rot-meter/app-lock-reels-limits/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://ramascript.com/brain-rot-meter/friends-accountability/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://ramascript.com/brain-rot-meter/screen-time-tracker/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>https://ramascript.com/brain-rot-meter/brain-rot-calculator/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -96,6 +114,42 @@
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://ramascript.com/brain-rot-meter/blog/type-intention-breathing-pause-app-blocker/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ramascript.com/brain-rot-meter/blog/track-android-screen-time-accurately-usage-events/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ramascript.com/brain-rot-meter/blog/snake-game-unlock-friction-stop-scrolling/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ramascript.com/brain-rot-meter/blog/hard-lock-vs-soft-friction-app-limits/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ramascript.com/brain-rot-meter/blog/friend-reality-check-messages-floating-pill/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ramascript.com/brain-rot-meter/blog/app-lock-with-math-challenge-android/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ramascript.com/brain-rot-meter/blog/how-to-stop-scrolling-instagram-reels/</loc>

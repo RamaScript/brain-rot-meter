@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Brain Rot Meter — Real-Time Instagram Reels &amp; YouTube Shorts Counter</title>
-  <meta name="description" content="Count every Instagram Reel &amp; YouTube Short in real time with a floating Android overlay. Track 10 brain rot stages, compare with friends, and stop doomscrolling. Free, zero ads, local-first." />
+  <title>Brain Rot Meter — Reels Counter, App Lock &amp; Screen Time (Android)</title>
+  <meta name="description" content="Count Instagram Reels &amp; YouTube Shorts live, lock apps with 6 unlock challenges (Hard Lock, Math, Snake, Breathing), track daily screen time, and keep friends accountable. Free, zero ads." />
   <meta name="author" content="Ramanand Kumar (RamaScript)" />
   <meta name="publisher" content="RamaScript" />
   <meta name="theme-color" content="#060608" />
@@ -64,7 +64,7 @@
         "softwareVersion": "2.0.3",
         "applicationCategory": "HealthApplication",
         "applicationSubCategory": "Productivity & Screen Time",
-        "description": "Real-time Instagram Reels and YouTube Shorts counter for Android. Features a draggable floating pill overlay, 10 brain rot stages (0–601+ reels), home screen widget, Guest Mode local tracking, and optional friend leaderboards with 6-character codes.",
+        "description": "Real-time Instagram Reels and YouTube Shorts counter, smart App Lock with 6 unlock challenges, accurate daily Screen Time tracker, 10 brain rot stages (0–601+ reels), home screen widget, and optional friend leaderboards with live watching alerts & floating pill Reality Check messages.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -85,14 +85,19 @@
           "Automatic Instagram Reels Swipe Counter",
           "Automatic YouTube Shorts Swipe Counter",
           "Draggable Floating Pill Overlay",
+          "App Lock & Daily Limits (Reel & Time Limits on Any Installed App)",
+          "6 Limit-Hit Unlock Modes: Hard Lock, Math Challenge, Snake Game (Score 15), 30s Breathing Pause, Type Intention & 30s Cooldown Wait",
+          "1 Daily Instant 5-Minute Snooze Per App (Soft-Friction Modes)",
+          "Live Screen Time Today & Searchable All-Apps Usage Dashboard (UsageEvents Since Local Midnight)",
           "10-Stage Brain Progression Mascot (0 to 601+ reels)",
           "5-Minute Sliding-Window Deduplication & 750ms Dwell Filter",
           "Platform Comparison & Daily/Weekly/30-Day Charts",
-          "Home Screen App Widget",
-          "Optional Friend Leaderboards with 6-Character Codes & Shareable Faceoff Cards",
+          "Home Screen App Widget (1x1, 2x1, 1x2, 2x2)",
+          "Friends Leaderboard with 6-Character Codes, 3-Tab Friend Detail (Chat | Stats | Faceoff) & Shareable Faceoff Cards",
+          "Live Watching Presence, 1-Tap Watching Alerts Bell & Floating Pill Water-Drop Messages",
           "Guest Mode Local On-Device SQLite Storage",
           "Midnight Auto-Reset & Pause Counting Control",
-          "Zero Third-Party Ads or Subscriptions"
+          "16 Localized Languages & Zero Third-Party Ads"
         ],
         "image": "https://ramascript.com/brain-rot-meter/og-image.png",
         "screenshot": "https://ramascript.com/brain-rot-meter/og-image.png"
@@ -616,19 +621,19 @@
       <!-- Bento 5 -->
       <div class="bento-card reveal">
         <div class="bento-icon-wrap">
-          <svg class="hgi hgi-lg" viewBox="0 0 24 24"><use href="#hgi-user-group"></use></svg>
+          <svg class="hgi hgi-lg" viewBox="0 0 24 24"><use href="#hgi-lock"></use></svg>
         </div>
-        <h3>Private 6-Character Friend Codes</h3>
-        <p>Zero phone numbers, zero contact syncing. Connect via anonymous 6-character tokens to compare daily counts and stages in real time.</p>
+        <h3>App Lock &amp; 6 Unlock Modes</h3>
+        <p>Set daily Reel or minute limits on Instagram, YouTube, or any installed app. Choose Hard Lock, Math Challenge, Snake Game (score 15), 30s Breathing Pause, Type Intention, or Cooldown Wait — plus 1 daily instant 5-min snooze. <a href="app-lock-reels-limits/" style="color:var(--accent);text-decoration:underline;">Explore App Lock →</a></p>
       </div>
 
       <!-- Bento 6 -->
       <div class="bento-card reveal">
         <div class="bento-icon-wrap">
-          <svg class="hgi hgi-lg" viewBox="0 0 24 24"><use href="#hgi-shield"></use></svg>
+          <svg class="hgi hgi-lg" viewBox="0 0 24 24"><use href="#hgi-timer"></use></svg>
         </div>
-        <h3>100% Local Device Privacy</h3>
-        <p>No video content is viewed, recorded, or sent to external servers. All counts stay on your device unless you opt into the friends leaderboard.</p>
+        <h3>Screen Time &amp; Live Friend Alerts</h3>
+        <p>Track accurate daily usage since local midnight with Top 5 + searchable all-apps stats. In Friends, get live watching alerts and Reality Check messages right inside your floating pill. <a href="screen-time-tracker/" style="color:var(--accent);text-decoration:underline;">Screen Time →</a> · <a href="friends-accountability/" style="color:var(--accent);text-decoration:underline;">Friends →</a></p>
       </div>
     </div>
   </section>
@@ -1206,7 +1211,7 @@
     <div class="section-header reveal">
       <span class="section-tag">
         <svg class="hgi hgi-sm" viewBox="0 0 24 24"><use href="#hgi-sparkles"></use></svg>
-        Knowledge Base · 50 Guides
+        Knowledge Base · 56 Guides
       </span>
       <h2>Learn To Beat <span class="accent">The Algorithm.</span></h2>
       <p>Deep, practical guides on counting reels, brain rot psychology, stopping doomscrolling, student focus, friend accountability, and Android privacy.</p>
@@ -1253,7 +1258,7 @@
 
     <div class="home-guides-cta reveal" style="display:flex;flex-wrap:wrap;gap:0.9rem;justify-content:center;">
       <a href="blog/" class="btn-secondary btn-large">
-        <span>Browse All 50 Guides</span>
+        <span>Browse All 56 Guides</span>
         <svg class="hgi" viewBox="0 0 24 24"><use href="#hgi-arrow-right"></use></svg>
       </a>
       <a href="brain-rot-calculator/" class="btn-primary btn-large">
@@ -1355,11 +1360,11 @@
       <h3>1. Personal Awareness &amp; Entertainment Use Only (No Medical Advice)</h3>
       <p>Brain Rot Meter, its 10-stage evolution scale, symptom classifications, timers, and metrics are designed strictly for habit awareness, personal productivity tracking, and entertainment gamification. <strong>Brain Rot Meter does NOT provide medical, neurological, clinical, psychiatric, or psychological diagnosis, treatment, or advice.</strong> Reliance on any information provided by the app or website is solely at your own discretion and risk.</p>
 
-      <h3>2. Android Accessibility Service Scope &amp; Local Processing</h3>
-      <p>Brain Rot Meter employs the Android <code>AccessibilityService</code> API strictly to recognize container transitions and vertical swipe gestures within supported short-form video players (Instagram Reels and YouTube Shorts). The Accessibility Service runs entirely in a sandboxed environment on your local device. <strong>It NEVER reads, logs, stores, captures, or transmits personal messages, chats, passwords, form entries, credentials, camera/microphone streams, or video content.</strong> Enabling this service is completely voluntary and can be revoked at any time via Android System Settings.</p>
+      <h3>2. Android AccessibilityService &amp; Optional Usage Access</h3>
+      <p>Brain Rot Meter uses the Android <code>AccessibilityService</code> API on-device to detect Instagram Reels &amp; YouTube Shorts viewer containers, vertical scroll gestures, and foreground transitions for user-configured <strong>App Lock</strong> rules. Optional <strong>Usage Access</strong> (<code>PACKAGE_USAGE_STATS</code>) computes accurate daily screen time since local midnight. <strong>It NEVER reads personal messages, chats, passwords, OTPs, form entries, camera/microphone streams, or video content.</strong> Both permissions are voluntary and revocable anytime in Android Settings.</p>
 
-      <h3>3. Data Collection &amp; Optional Cloud Sync</h3>
-      <p>In Guest Mode, all core counters, platform splits (Instagram vs YouTube), daily milestones, and stage calculations stay exclusively in your device's local SQLite database. If you voluntarily sign in (Email or Google via Firebase Authentication) to join the Friends Leaderboard, your account display profile, 6-character friend code, and aggregate reel counts sync securely via Google Cloud Firestore. Crash diagnostics use Firebase Crashlytics to fix bugs. We never sell user data or run third-party ads.</p>
+      <h3>3. Data Collection, Friends Sync &amp; Push Notifications</h3>
+      <p>In Guest Mode, Reel counters, daily history, App Lock rules, and screen-time metrics remain strictly on-device in local SQLite (<code>brainrot_counts.db</code>) and SharedPreferences. If you voluntarily sign in (Email or Google via Firebase Authentication) for the Friends Leaderboard, your display profile, 6-character friend code, aggregate counts, live watching presence, latest 25 Reality Check messages, and an FCM push token (to deliver friend messages &amp; opt-in watching alerts) are processed via Google Cloud Firestore &amp; Firebase Cloud Messaging. Basic app analytics (Firebase Analytics / Play Install Referrer) and crash diagnostics (Firebase Crashlytics) help improve reliability. We never sell user data or run third-party ads.</p>
 
       <h3>4. Disclaimer of Warranties ("AS IS" &amp; "AS AVAILABLE")</h3>
       <p>Brain Rot Meter and this website are provided strictly on an <strong>“AS IS”</strong> and <strong>“AS AVAILABLE”</strong> basis without warranties of any kind, whether express, statutory, or implied, including but not limited to merchantability, fitness for a particular purpose, non-infringement, or continuous uptime. RamaScript makes no guarantee that reel detection will remain uninterrupted or compatible with future third-party application UI updates.</p>
@@ -1391,6 +1396,9 @@
       <p class="footer-tagline">Count Every Reel. Watch Your Brain Rot.</p>
 
       <nav class="footer-nav">
+        <a href="app-lock-reels-limits/">App Lock</a>
+        <a href="screen-time-tracker/">Screen Time</a>
+        <a href="friends-accountability/">Friends</a>
         <a href="brain-rot-calculator/">Calculator</a>
         <a href="brain-rot-quiz/">Quiz</a>
         <a href="stages/">10 Stages</a>
@@ -1398,7 +1406,7 @@
         <a href="youtube-shorts-tracker/">Shorts Tracker</a>
         <a href="stop-doomscrolling/">Stop Doomscrolling</a>
         <a href="vs-digital-wellbeing/">vs Digital Wellbeing</a>
-        <a href="blog/">Blog (50 Guides)</a>
+        <a href="blog/">Blog (56 Guides)</a>
         <a href="faq/">FAQ</a>
         <a href="about/">About</a>
         <a href="changelog/">Changelog</a>
