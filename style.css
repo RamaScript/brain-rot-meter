@@ -25,9 +25,9 @@
   --text-muted:      #8E8E99;
   --text-dim:        #52525B;
   
-  --font-display:    'Syne', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display:    'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-body:       'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-mono:       'Space Mono', monospace;
+  --font-mono:       'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
   
   --radius-xl:       28px;
   --radius-lg:       20px;
@@ -170,6 +170,7 @@ section {
   font-family: var(--font-display);
   font-size: clamp(2.2rem, 4.8vw, 3.4rem);
   font-weight: 800;
+  font-variant-numeric: tabular-nums;
   line-height: 1.12;
   letter-spacing: -0.03em;
   color: var(--text-primary);
