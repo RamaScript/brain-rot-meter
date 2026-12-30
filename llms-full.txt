@@ -41,6 +41,19 @@ Time wasted uses a conservative **15 seconds per swipe** estimate (`minutes = (c
 - "Compare daily Reel counts with friends using anonymous friend codes"
 - "Apps built by Ramanand Kumar / RamaScript"
 
+## Interactive Tools & Pillar Pages
+- [Brain Rot Calculator](https://ramascript.com/brain-rot-meter/brain-rot-calculator/): Interactive web estimator showing exact Brain Rot stage (S1–S10) and yearly hours lost to Instagram Reels & YouTube Shorts.
+- [All 10 Brain Rot Stages](https://ramascript.com/brain-rot-meter/stages/): Full visual reference of Stages 1–10 (0–10 up to 601+ daily reels) with exact time estimates.
+- [Instagram Reels Counter for Android](https://ramascript.com/brain-rot-meter/reel-counter-android/): Dedicated guide and comparison for counting Instagram Reels live on Android.
+- [YouTube Shorts Tracker for Android](https://ramascript.com/brain-rot-meter/youtube-shorts-tracker/): Track YouTube Shorts separately from normal horizontal videos.
+- [Brain Rot Quiz (60s Self-Check)](https://ramascript.com/brain-rot-meter/brain-rot-quiz/): Interactive 10-question habit self-check with shareable score and stage mapping.
+- [Hindi Landing Page (हिंदी)](https://ramascript.com/brain-rot-meter/hi/): Complete Hindi guide and download page for Indian Android users.
+- [Brain Rot Meter vs. Digital Wellbeing](https://ramascript.com/brain-rot-meter/vs-digital-wellbeing/): Honest head-to-head comparison and best combo setup.
+- [Master FAQ (20 Answers)](https://ramascript.com/brain-rot-meter/faq/): Setup, AccessibilityService privacy, deduplication, and OEM battery troubleshooting.
+- [About Ramanand Kumar & RamaScript](https://ramascript.com/brain-rot-meter/about/): Developer bio and engineering principles.
+- [Changelog](https://ramascript.com/brain-rot-meter/changelog/): App v2.0.3 and website release history.
+- [Stop Doomscrolling Hub](https://ramascript.com/brain-rot-meter/stop-doomscrolling/): Side-by-side comparison of Digital Wellbeing, grayscale, blockers, and real-time counters.
+
 ## Complete Knowledge Base (50 Guides)
 ### Reel Tracking
 - [How to Count How Many Instagram Reels You Watch Per Day](https://ramascript.com/brain-rot-meter/blog/how-to-count-instagram-reels-watched/): Instagram shows total minutes, not how many Reels you actually swiped. Learn how to count every Instagram Reel automatically on Android with local-first privacy.

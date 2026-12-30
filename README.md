@@ -38,6 +38,19 @@ Standard screen-time dashboards only report total elapsed minutes after the dama
 | S9 | Critical | 401–600 | 100–150 min |
 | S10 | Dead Brain | 601+ | 150+ min |
 
+## Free Tools & Landing Pages
+
+- **Interactive Brain Rot Calculator:** https://ramascript.com/brain-rot-meter/brain-rot-calculator/
+- **All 10 Brain Rot Stages:** https://ramascript.com/brain-rot-meter/stages/
+- **Instagram Reels Counter (Android):** https://ramascript.com/brain-rot-meter/reel-counter-android/
+- **YouTube Shorts Tracker (Android):** https://ramascript.com/brain-rot-meter/youtube-shorts-tracker/
+- **Interactive Brain Rot Quiz:** https://ramascript.com/brain-rot-meter/brain-rot-quiz/
+- **Stop Doomscrolling Hub:** https://ramascript.com/brain-rot-meter/stop-doomscrolling/
+- **vs. Digital Wellbeing:** https://ramascript.com/brain-rot-meter/vs-digital-wellbeing/
+- **Master FAQ (20 Q&As):** https://ramascript.com/brain-rot-meter/faq/
+- **Hindi Page (हिंदी):** https://ramascript.com/brain-rot-meter/hi/
+- **About & Changelog:** https://ramascript.com/brain-rot-meter/about/ · https://ramascript.com/brain-rot-meter/changelog/
+
 ## Knowledge Base (50 Free Guides)
 
 Explore **50 practical guides** on counting Reels & Shorts, brain rot psychology, stopping doomscrolling, student focus, friend accountability, and Android privacy:

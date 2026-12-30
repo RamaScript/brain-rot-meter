@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brain Rot Quiz: How Cooked Are You? (10-Question Self-Check)</title>
+  <meta name="description" content="Take our free 60-second Brain Rot Quiz to check your Instagram Reels &amp; YouTube Shorts habits. Instant score, stage match, reset tips, and shareable results." />
+  <meta name="author" content="Ramanand Kumar (RamaScript)" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="theme-color" content="#060608" />
+  <link rel="canonical" href="https://ramascript.com/brain-rot-meter/brain-rot-quiz/" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="alternate" type="application/rss+xml" title="Brain Rot Meter Blog RSS" href="../blog/feed.xml" />
+  <link rel="help" type="text/plain" href="../llms.txt" title="LLM Context Index" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Brain Rot Meter" />
+  <meta property="og:url" content="https://ramascript.com/brain-rot-meter/brain-rot-quiz/" />
+  <meta property="og:title" content="Brain Rot Quiz: How Cooked Are You? (10-Question Self-Check)" />
+  <meta property="og:description" content="Take our free 60-second Brain Rot Quiz to check your Instagram Reels &amp; YouTube Shorts habits. Instant score, stage match, reset tips, and shareable results." />
+  <meta property="og:image" content="https://ramascript.com/brain-rot-meter/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Brain Rot Quiz: How Cooked Are You? (10-Question Self-Check)" />
+  <meta name="twitter:description" content="Take our free 60-second Brain Rot Quiz to check your Instagram Reels &amp; YouTube Shorts habits. Instant score, stage match, reset tips, and shareable results." />
+  <meta name="twitter:image" content="https://ramascript.com/brain-rot-meter/og-image.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="../blog/blog.css" />
+  <style>
+    .pillar-hero { max-width: 1080px; margin: 0 auto; padding: 8rem 2rem 3rem; text-align: center; position: relative; z-index: 1; }
+    .pillar-hero h1 { font-family: var(--font-display); font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 800; line-height: 1.09; letter-spacing: -0.03em; color: var(--text-primary); margin-bottom: 1rem; }
+    .pillar-hero p { max-width: 720px; margin: 0 auto 1.8rem; color: var(--text-muted); font-size: 1.08rem; }
+    .pillar-cta-row { display: flex; flex-wrap: wrap; gap: 0.9rem; justify-content: center; }
+    .pillar-wrap { max-width: 1080px; margin: 0 auto; padding: 1.5rem 2rem 4.5rem; position: relative; z-index: 1; }
+    .pillar-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.35rem; margin: 2rem 0; }
+    .pillar-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.5rem; }
+    .pillar-card h3 { font-family: var(--font-display); font-size: 1.15rem; color: var(--text-primary); margin-bottom: 0.5rem; }
+    .pillar-card p { font-size: 0.92rem; color: var(--text-muted); line-height: 1.58; }
+    .pillar-section-title { font-family: var(--font-display); font-size: clamp(1.65rem, 3vw, 2.2rem); font-weight: 800; color: var(--text-primary); margin: 2.75rem 0 0.85rem; }
+    .pillar-lead { color: var(--text-muted); font-size: 1rem; max-width: 740px; margin-bottom: 1.4rem; line-height: 1.65; }
+    .stage-grid-full { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.35rem; margin-top: 1.5rem; }
+    .stage-full-card { display: flex; gap: 1.25rem; align-items: center; background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.35rem; scroll-margin-top: 90px; }
+    .stage-full-card img { width: 96px; height: 72px; object-fit: contain; flex-shrink: 0; }
+    .stage-full-meta { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.25rem; }
+    .stage-full-card h2 { font-family: var(--font-display); font-size: 1.25rem; color: var(--text-primary); margin-bottom: 0.3rem; }
+    .stage-full-card p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 0.3rem; }
+    .stage-full-time { font-family: var(--font-mono); font-size: 0.74rem; color: var(--accent-light); }
+    @media (max-width: 900px) { .pillar-grid, .stage-grid-full { grid-template-columns: 1fr; } }
+    @media (max-width: 640px) { .pillar-hero { padding: 6.5rem 1.25rem 2rem; } .pillar-wrap { padding: 1rem 1.25rem 3.5rem; } .stage-full-card { flex-direction: column; text-align: center; } }
+    
+    .quiz-list { display: grid; gap: 1rem; margin-bottom: 2rem; }
+    .quiz-q { background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.35rem 1.5rem; }
+    .quiz-q-num { font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent); margin-bottom: 0.35rem; letter-spacing: 0.08em; }
+    .quiz-q h3 { font-family: var(--font-display); font-size: 1.08rem; color: var(--text-primary); margin-bottom: 0.9rem; line-height: 1.35; }
+    .quiz-opts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.65rem; }
+    .quiz-opt { padding: 0.65rem 0.75rem; border-radius: 12px; border: 1px solid var(--border); background: rgba(255,255,255,0.03); color: var(--text-secondary); font-family: var(--font-mono); font-size: 0.78rem; cursor: pointer; transition: var(--transition); }
+    .quiz-opt:hover { border-color: rgba(245,158,11,0.45); color: #fff; }
+    .quiz-opt.selected { background: linear-gradient(135deg, #FBBF24, #F59E0B); color: #060608; border-color: transparent; font-weight: 700; }
+    .quiz-result { display: none; text-align: center; background: radial-gradient(circle at top, rgba(245,158,11,0.14), rgba(18,18,24,0.96)); border: 1px solid rgba(245,158,11,0.4); border-radius: var(--radius-xl); padding: 2.25rem; margin: 2rem 0; }
+    .quiz-result img { width: 150px; height: 112px; object-fit: contain; margin: 0 auto 0.75rem; }
+    .quiz-score-big { font-family: var(--font-display); font-size: 3rem; font-weight: 800; line-height: 1; }
+    @media (max-width: 640px) { .quiz-opts { grid-template-columns: 1fr; } }
+    
+  </style>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Brain Rot Quiz — Am I Cooked? 10-Question Self-Check",
+      "url": "https://ramascript.com/brain-rot-meter/brain-rot-quiz/",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Any (Web Browser)",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Free 10-question interactive Brain Rot self-check quiz for Instagram Reels & YouTube Shorts habits. Instant score, stage match, and shareable results."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ramascript.com/brain-rot-meter/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Brain Rot Quiz",
+          "item": "https://ramascript.com/brain-rot-meter/brain-rot-quiz/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the Brain Rot Quiz a medical test?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. This 10-question quiz is an informal habit-awareness self-check for entertainment and digital wellbeing reflection — not medical or clinical advice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is the Brain Rot Quiz score calculated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each answer scores 0 (Rarely), 5 (Sometimes), or 10 (Almost Daily) across 10 everyday scrolling patterns, totaling 0 to 100% and mapping to Brain Rot Meter awareness stages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I measure my real daily count instead of taking a quiz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Install the free Brain Rot Meter Android app to count every Instagram Reel and YouTube Short live with a draggable floating overlay."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden;" aria-hidden="true">
+  <defs>
+    <symbol id="hgi-user-group" viewBox="0 0 24 24">
+      <circle cx="12" cy="7" r="3" />
+      <path d="M6.5 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5" stroke-linecap="round" />
+      <circle cx="5" cy="8.5" r="2" />
+      <path d="M2.5 17.5c0-1.8 1.3-3.2 3-3.5" stroke-linecap="round" />
+      <circle cx="19" cy="8.5" r="2" />
+      <path d="M18.5 14c1.7.3 3 1.7 3 3.5" stroke-linecap="round" />
+    </symbol>
+    <symbol id="hgi-download" viewBox="0 0 24 24">
+      <path d="M12 3v12M7 10l5 5 5-5M4 17v2a2 2 0 002 2h16a2 2 0 002-2v-2" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="hgi-google-play" viewBox="0 0 24 24">
+      <path d="M5 3.5L19 12L5 20.5V3.5Z" stroke-linejoin="round" />
+      <path d="M5 3.5L14 12M5 20.5L14 12" />
+    </symbol>
+  </defs>
+</svg>
+<div class="bg-ambient" aria-hidden="true">
+  <div class="ambient-orb orb-1"></div>
+  <div class="ambient-orb orb-2"></div>
+</div>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">
+      <img src="../assets/logo.webp" alt="Brain Rot Meter" class="nav-logo-img" width="36" height="36" />
+      <span class="nav-logo-text">Brain Rot Meter</span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../brain-rot-calculator/">Calculator</a></li>
+      <li><a href="../stages/">10 Stages</a></li>
+      <li><a href="../reel-counter-android/">Reels</a></li>
+      <li><a href="../youtube-shorts-tracker/">Shorts</a></li>
+      <li><a href="../blog/">Blog</a></li>
+      <li>
+        <a href="../connect.html" class="nav-link-connect">
+          <svg class="hgi hgi-sm" viewBox="0 0 24 24"><use href="#hgi-user-group"></use></svg>
+          <span>Friends</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://play.google.com/store/apps/details?id=com.ramascript.brainrotmeter" target="_blank" rel="noopener noreferrer" class="nav-cta">
+          <svg class="hgi hgi-sm" viewBox="0 0 24 24"><use href="#hgi-download"></use></svg>
+          <span>Get Free App</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+
+<header class="pillar-hero">
+  <span class="section-tag">Free Viral Self-Check · 60 Seconds</span>
+  <h1>Brain Rot <span class="accent">Quiz</span>: How Cooked Are You?</h1>
+  <p>Answer 10 honest questions about your Instagram Reels &amp; YouTube Shorts habits to see your score, matched Brain Rot stage, and next reset move. <em>(For habit awareness only — not medical advice.)</em></p>
+</header>
+<main class="pillar-wrap">
+  <div class="quiz-list">
+    <div class="quiz-q" data-q="0">
+  <div class="quiz-q-num">Q01 / 10</div>
+  <h3>I reopen Instagram or YouTube within 30 seconds of closing it out of pure reflex.</h3>
+  <div class="quiz-opts">
+    <button type="button" class="quiz-opt" data-val="0">Rarely (0)</button>
+    <button type="button" class="quiz-opt" data-val="5">Sometimes (5)</button>
+    <button type="button" class="quiz-opt" data-val="10">Almost Daily (10)</button>
+  </div>
+</div>
+<div class="quiz-q" data-q="1">
+  <div class="quiz-q-num">Q02 / 10</div>
+  <h3>I open Reels/Shorts intending to watch &#x27;just 2&#x27; and end up losing 20+ minutes.</h3>
+  <div class="quiz-opts">
+    <button type="button" class="quiz-opt" data-val="0">Rarely (0)</button>
+    <button type="button" class="quiz-opt" data-val="5">Sometimes (5)</button>
+    <button type="button" class="quiz-opt" data-val="10">Almost Daily (10)</button>
+  </div>
+</div>
+<div class="quiz-q" data-q="2">
+  <div class="quiz-q-num">Q03 / 10</div>
+  <h3>I reach for my phone during 30-second waits (elevator, kettle boiling, traffic light).</h3>
+  <div class="quiz-opts">
+    <button type="button" class="quiz-opt" data-val="0">Rarely (0)</button>
+    <button type="button" class="quiz-opt" data-val="5">Sometimes (5)</button>
+    <button type="button" class="quiz-opt" data-val="10">Almost Daily (10)</button>
+  </div>
+</div>
+<div class="quiz-q" data-q="3">
+  <div class="quiz-q-num">Q04 / 10</div>
+  <h3>I watch Reels or Shorts in bed after I already planned to sleep.</h3>
+  <div class="quiz-opts">
+    <button type="button" class="quiz-opt" data-val="0">Rarely (0)</button>
+    <button type="button" class="quiz-opt" data-val="5">Sometimes (5)</button>
+    <button type="button" class="quiz-opt" data-val="10">Almost Daily (10)</button>
+  </div>
+</div>
+<div class="quiz-q" data-q="4">
+  <div class="quiz-q-num">Q05 / 10</div>
+  <h3>When I lock my phone, I struggle to remember the last 5 videos I just watched.</h3>
+  <div class="quiz-opts">
+    <button type="button" class="quiz-opt" data-val="0">Rarely (0)</button>
+    <button type="button" class="quiz-opt" data-val="5">Sometimes (5)</button>
+    <button type="button" class="quiz-opt" data-val="10">Almost Daily (10)</button>
+  </div>
+</div>
+<div class="quiz-q" data-q="5">
+  <div class="quiz-q-num">Q06 / 10</div>
+  <h3>I check Reels/Shorts within the first 10 minutes of waking up.</h3>
+  <div class="quiz-opts">
+    <button type="button" class="quiz-opt" data-val="0">Rarely (0)</button>
+    <button type="button" class="quiz-opt" data-val="5">Sometimes (5)</button>
+    <button type="button" class="quiz-opt" data-val="10">Almost Daily (10)</button>
+  </div>
+</div>
+<div class="quiz-q" data-q="6">
+  <div class="quiz-q-num">Q07 / 10</div>
+  <h3>I pull up short videos during work/study breaks and return feeling foggier.</h3>
+  <div class="quiz-opts">
+    <button type="button" class="quiz-opt" data-val="0">Rarely (0)</button>
+    <button type="button" class="quiz-opt" data-val="5">Sometimes (5)</button>
+    <button type="button" class="quiz-opt" data-val="10">Almost Daily (10)</button>
+  </div>
+</div>
+<div class="quiz-q" data-q="7">
+  <div class="quiz-q-num">Q08 / 10</div>
+  <h3>Reading a long article or book page makes me feel impatient or fidgety.</h3>
+  <div class="quiz-opts">
+    <button type="button" class="quiz-opt" data-val="0">Rarely (0)</button>
+    <button type="button" class="quiz-opt" data-val="5">Sometimes (5)</button>
+    <button type="button" class="quiz-opt" data-val="10">Almost Daily (10)</button>
+  </div>
+</div>
+<div class="quiz-q" data-q="8">
+  <div class="quiz-q-num">Q09 / 10</div>
+  <h3>I watch short videos while eating, brushing, or while another show is playing.</h3>
+  <div class="quiz-opts">
+    <button type="button" class="quiz-opt" data-val="0">Rarely (0)</button>
+    <button type="button" class="quiz-opt" data-val="5">Sometimes (5)</button>
+    <button type="button" class="quiz-opt" data-val="10">Almost Daily (10)</button>
+  </div>
+</div>
+<div class="quiz-q" data-q="9">
+  <div class="quiz-q-num">Q10 / 10</div>
+  <h3>I underestimate how many Reels/Shorts I watch every day when I guess.</h3>
+  <div class="quiz-opts">
+    <button type="button" class="quiz-opt" data-val="0">Rarely (0)</button>
+    <button type="button" class="quiz-opt" data-val="5">Sometimes (5)</button>
+    <button type="button" class="quiz-opt" data-val="10">Almost Daily (10)</button>
+  </div>
+</div>
+  </div>
+  <div style="text-align:center;">
+    <button type="button" id="quiz-calc-btn" class="btn-primary btn-large">Reveal My Brain Rot Score</button>
+    <p id="quiz-warn" style="color:#F87171;font-family:var(--font-mono);font-size:0.82rem;margin-top:0.75rem;"></p>
+  </div>
+
+  <div class="quiz-result" id="quiz-result">
+    <img id="qr-img" src="../assets/brains/stage1.webp" alt="Result stage" width="150" height="112" />
+    <div class="quiz-score-big" id="qr-score">0%</div>
+    <h2 id="qr-title" style="font-family:var(--font-display);font-size:1.75rem;margin:0.4rem 0 0.6rem;">Stage</h2>
+    <p id="qr-desc" style="color:var(--text-secondary);max-width:560px;margin:0 auto 1.4rem;"></p>
+    <div class="pillar-cta-row">
+      <button type="button" id="qr-copy" class="btn-secondary">Copy Shareable Result</button>
+      <a id="qr-share-x" href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary">Share on X</a>
+      <a href="https://play.google.com/store/apps/details?id=com.ramascript.brainrotmeter&referrer=utm_source%3Dquiz_page" target="_blank" rel="noopener noreferrer" class="btn-primary">Track Real Count Free</a>
+    </div>
+  </div>
+
+  <section class="article-faq" id="faq"><h2>Quiz FAQs</h2><details><summary>Is the Brain Rot Quiz a medical test?</summary><p>No. This 10-question quiz is an informal habit-awareness self-check for entertainment and digital wellbeing reflection — not medical or clinical advice.</p></details>
+<details><summary>How is the Brain Rot Quiz score calculated?</summary><p>Each answer scores 0 (Rarely), 5 (Sometimes), or 10 (Almost Daily) across 10 everyday scrolling patterns, totaling 0 to 100% and mapping to Brain Rot Meter awareness stages.</p></details>
+<details><summary>How can I measure my real daily count instead of taking a quiz?</summary><p>Install the free Brain Rot Meter Android app to count every Instagram Reel and YouTube Short live with a draggable floating overlay.</p></details></section>
+</main>
+
+
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-brand">
+      <img src="../assets/logo.webp" alt="Brain Rot Meter" class="footer-logo-img" width="26" height="26" loading="lazy" decoding="async" />
+      <span>Brain Rot Meter</span>
+    </div>
+    <p class="footer-tagline">Count Every Reel. Watch Your Brain Rot.</p>
+    <nav class="footer-nav">
+      <a href="../index.html">Home</a>
+      <a href="../brain-rot-calculator/">Calculator</a>
+      <a href="../stages/">10 Stages</a>
+      <a href="../reel-counter-android/">Reels Counter</a>
+      <a href="../youtube-shorts-tracker/">Shorts Tracker</a>
+      <a href="../stop-doomscrolling/">Stop Doomscrolling</a>
+      <a href="../blog/">Blog (50 Guides)</a>
+      <a href="../connect.html">Connect Friend</a>
+      <a href="../privacy.html">Privacy &amp; Terms</a>
+      <a href="../llms.txt">llms.txt</a>
+    </nav>
+    <div class="footer-meta">
+      <span>v2.0.3</span>
+      <span>•</span>
+      <span>© 2026 Brain Rot Meter · Built by <a href="https://github.com/ramascript" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600;">Ramanand Kumar (RamaScript)</a></span>
+      <span>•</span>
+      <span>All rights reserved</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function() {
+  const toggle = document.getElementById('nav-toggle');
+  const links = document.getElementById('nav-links');
+  if (toggle && links) {
+    toggle.addEventListener('click', () => links.classList.toggle('open'));
+  }
+  const nav = document.getElementById('navbar');
+  window.addEventListener('scroll', () => nav && nav.classList.toggle('scrolled', window.scrollY > 30), { passive: true });
+})();
+
+(function() {
+  const answers = new Array(10).fill(null);
+  const resBox = document.getElementById('quiz-result');
+  const submitBtn = document.getElementById('quiz-calc-btn');
+  const warn = document.getElementById('quiz-warn');
+
+  const tiers = [
+    [15, 1, 'Perfectly Healthy', '#22C55E', 'Your scrolling looks intentional and calm. Keep those clean habits!'],
+    [35, 3, 'Brain Fog Zone', '#FACC15', 'Mild autopilot habits are creeping in. Start tracking a 3-day baseline to catch spikes early.'],
+    [60, 6, 'Officially Fried', '#EA580C', 'Reels & Shorts are draining real focus. Add home-screen friction and turn on a live floating pill.'],
+    [80, 8, 'Rotting Fast', '#DC2626', 'Heavy loop detected. Run the 7-Day Reel Detox Challenge and pair up with one accountability friend.'],
+    [100, 10, 'Dead Brain (Time to Reset!)', '#A855F7', 'Maximum overload — zero shame, just clear data. Charge your phone across the room tonight and track Day 1 tomorrow.'],
+  ];
+
+  function renderScore(score) {
+    const t = tiers.find(x => score <= x[0]) || tiers[4];
+    resBox.style.display = 'block';
+    document.getElementById('qr-img').src = `../assets/brains/stage${t[1]}.webp`;
+    document.getElementById('qr-img').alt = `Stage ${t[1]}: ${t[2]}`;
+    const big = document.getElementById('qr-score');
+    big.textContent = `${score}%`;
+    big.style.color = t[3];
+    document.getElementById('qr-title').textContent = `Stage ${t[1]} · ${t[2]}`;
+    document.getElementById('qr-title').style.color = t[3];
+    document.getElementById('qr-desc').textContent = t[4];
+    const url = `https://ramascript.com/brain-rot-meter/brain-rot-quiz/?score=${score}`;
+    const msg = `I scored ${score}% (${t[2]}) on the Brain Rot Self-Check Quiz! Take yours:`;
+    document.getElementById('qr-share-x').href = `https://twitter.com/intent/tweet?text=${encodeURIComponent(msg)}&url=${encodeURIComponent(url)}`;
+    document.getElementById('qr-copy').dataset.share = `${msg} ${url}`;
+    resBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  document.querySelectorAll('.quiz-q').forEach(qEl => {
+    const idx = parseInt(qEl.dataset.q);
+    qEl.querySelectorAll('.quiz-opt').forEach(btn => {
+      btn.addEventListener('click', () => {
+        qEl.querySelectorAll('.quiz-opt').forEach(b => b.classList.remove('selected'));
+        btn.classList.add('selected');
+        answers[idx] = parseInt(btn.dataset.val);
+        warn.textContent = '';
+      });
+    });
+  });
+
+  submitBtn.addEventListener('click', () => {
+    const answered = answers.filter(x => x !== null).length;
+    if (answered < 10) {
+      warn.textContent = `Please answer all 10 questions (${answered}/10 answered).`;
+      return;
+    }
+    const total = answers.reduce((a, b) => a + b, 0);
+    renderScore(total);
+  });
+
+  document.getElementById('qr-copy').addEventListener('click', function() {
+    navigator.clipboard.writeText(this.dataset.share || window.location.href).then(() => {
+      const old = this.textContent;
+      this.textContent = 'Copied!';
+      setTimeout(() => this.textContent = old, 1800);
+    });
+  });
+
+  const sp = new URLSearchParams(window.location.search).get('score');
+  if (sp !== null && !isNaN(parseInt(sp))) {
+    renderScore(Math.min(100, Math.max(0, parseInt(sp))));
+  }
+})();
+
+</script>
+</body>
+</html>

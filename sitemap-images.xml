@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://ramascript.com/brain-rot-meter/stages/</loc>
+    <image:image>
+      <image:loc>https://ramascript.com/brain-rot-meter/og-image.png</image:loc>
+      <image:title>Brain Rot Meter — Real-Time Instagram Reels &amp; YouTube Shorts Counter</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramascript.com/brain-rot-meter/assets/logo.webp</image:loc>
+      <image:title>Brain Rot Meter App Logo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramascript.com/brain-rot-meter/assets/demo-poster.webp</image:loc>
+      <image:title>Brain Rot Meter 40-second Demo Video Thumbnail</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramascript.com/brain-rot-meter/assets/brains/stage1.webp</image:loc>
+      <image:title>Brain Rot Meter Stage 1: Perfectly Healthy (0–10 reels/day)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramascript.com/brain-rot-meter/assets/brains/stage2.webp</image:loc>
+      <image:title>Brain Rot Meter Stage 2: Slightly Distracted (11–25 reels/day)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramascript.com/brain-rot-meter/assets/brains/stage3.webp</image:loc>
+      <image:title>Brain Rot Meter Stage 3: Brain Fog (26–50 reels/day)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramascript.com/brain-rot-meter/assets/brains/stage4.webp</image:loc>
+      <image:title>Brain Rot Meter Stage 4: Sleepy Mode (51–75 reels/day)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramascript.com/brain-rot-meter/assets/brains/stage5.webp</image:loc>
+      <image:title>Brain Rot Meter Stage 5: Overstimulated (76–100 reels/day)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramascript.com/brain-rot-meter/assets/brains/stage6.webp</image:loc>
+      <image:title>Brain Rot Meter Stage 6: Fried (101–150 reels/day)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramascript.com/brain-rot-meter/assets/brains/stage7.webp</image:loc>
+      <image:title>Brain Rot Meter Stage 7: Damaged (151–250 reels/day)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramascript.com/brain-rot-meter/assets/brains/stage8.webp</image:loc>
+      <image:title>Brain Rot Meter Stage 8: Rotting (251–400 reels/day)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramascript.com/brain-rot-meter/assets/brains/stage9.webp</image:loc>
+      <image:title>Brain Rot Meter Stage 9: Critical (401–600 reels/day)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramascript.com/brain-rot-meter/assets/brains/stage10.webp</image:loc>
+      <image:title>Brain Rot Meter Stage 10: Dead Brain (601+ reels/day)</image:title>
+    </image:image>
+  </url>
+</urlset>

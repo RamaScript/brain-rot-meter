@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube Shorts Tracker for Android — Count Shorts Separately</title>
+  <meta name="description" content="Track YouTube Shorts watched on Android separately from normal long-form videos. Floating live counter, 10 brain rot stages, zero ads, local-first privacy." />
+  <meta name="author" content="Ramanand Kumar (RamaScript)" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="theme-color" content="#060608" />
+  <link rel="canonical" href="https://ramascript.com/brain-rot-meter/youtube-shorts-tracker/" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="alternate" type="application/rss+xml" title="Brain Rot Meter Blog RSS" href="../blog/feed.xml" />
+  <link rel="help" type="text/plain" href="../llms.txt" title="LLM Context Index" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Brain Rot Meter" />
+  <meta property="og:url" content="https://ramascript.com/brain-rot-meter/youtube-shorts-tracker/" />
+  <meta property="og:title" content="YouTube Shorts Tracker for Android — Count Shorts Separately" />
+  <meta property="og:description" content="Track YouTube Shorts watched on Android separately from normal long-form videos. Floating live counter, 10 brain rot stages, zero ads, local-first privacy." />
+  <meta property="og:image" content="https://ramascript.com/brain-rot-meter/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="YouTube Shorts Tracker for Android — Count Shorts Separately" />
+  <meta name="twitter:description" content="Track YouTube Shorts watched on Android separately from normal long-form videos. Floating live counter, 10 brain rot stages, zero ads, local-first privacy." />
+  <meta name="twitter:image" content="https://ramascript.com/brain-rot-meter/og-image.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="../blog/blog.css" />
+  <style>
+    .pillar-hero { max-width: 1080px; margin: 0 auto; padding: 8rem 2rem 3rem; text-align: center; position: relative; z-index: 1; }
+    .pillar-hero h1 { font-family: var(--font-display); font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 800; line-height: 1.09; letter-spacing: -0.03em; color: var(--text-primary); margin-bottom: 1rem; }
+    .pillar-hero p { max-width: 720px; margin: 0 auto 1.8rem; color: var(--text-muted); font-size: 1.08rem; }
+    .pillar-cta-row { display: flex; flex-wrap: wrap; gap: 0.9rem; justify-content: center; }
+    .pillar-wrap { max-width: 1080px; margin: 0 auto; padding: 1.5rem 2rem 4.5rem; position: relative; z-index: 1; }
+    .pillar-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.35rem; margin: 2rem 0; }
+    .pillar-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.5rem; }
+    .pillar-card h3 { font-family: var(--font-display); font-size: 1.15rem; color: var(--text-primary); margin-bottom: 0.5rem; }
+    .pillar-card p { font-size: 0.92rem; color: var(--text-muted); line-height: 1.58; }
+    .pillar-section-title { font-family: var(--font-display); font-size: clamp(1.65rem, 3vw, 2.2rem); font-weight: 800; color: var(--text-primary); margin: 2.75rem 0 0.85rem; }
+    .pillar-lead { color: var(--text-muted); font-size: 1rem; max-width: 740px; margin-bottom: 1.4rem; line-height: 1.65; }
+    .stage-grid-full { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.35rem; margin-top: 1.5rem; }
+    .stage-full-card { display: flex; gap: 1.25rem; align-items: center; background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.35rem; scroll-margin-top: 90px; }
+    .stage-full-card img { width: 96px; height: 72px; object-fit: contain; flex-shrink: 0; }
+    .stage-full-meta { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.25rem; }
+    .stage-full-card h2 { font-family: var(--font-display); font-size: 1.25rem; color: var(--text-primary); margin-bottom: 0.3rem; }
+    .stage-full-card p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 0.3rem; }
+    .stage-full-time { font-family: var(--font-mono); font-size: 0.74rem; color: var(--accent-light); }
+    @media (max-width: 900px) { .pillar-grid, .stage-grid-full { grid-template-columns: 1fr; } }
+    @media (max-width: 640px) { .pillar-hero { padding: 6.5rem 1.25rem 2rem; } .pillar-wrap { padding: 1rem 1.25rem 3.5rem; } .stage-full-card { flex-direction: column; text-align: center; } }
+    
+  </style>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Brain Rot Meter — YouTube Shorts Tracker for Android",
+      "operatingSystem": "Android 8.0+",
+      "softwareVersion": "2.0.3",
+      "applicationCategory": "HealthApplication",
+      "url": "https://ramascript.com/brain-rot-meter/youtube-shorts-tracker/",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.ramascript.brainrotmeter",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Brain Rot Meter count normal horizontal YouTube videos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Detection activates strictly inside YouTube's Shorts vertical player containers, leaving lectures, tutorials, podcasts, and music untouched."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I track YouTube Shorts and Instagram Reels separately?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The Stats tab breaks down your exact split between YouTube Shorts and Instagram Reels across daily, 7-day, and 30-day charts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does browsing comments under a Short trigger extra counts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. When YouTube's engagement panel or bottom sheet opens, counting pauses automatically."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ramascript.com/brain-rot-meter/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "YouTube Shorts Tracker",
+          "item": "https://ramascript.com/brain-rot-meter/youtube-shorts-tracker/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden;" aria-hidden="true">
+  <defs>
+    <symbol id="hgi-user-group" viewBox="0 0 24 24">
+      <circle cx="12" cy="7" r="3" />
+      <path d="M6.5 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5" stroke-linecap="round" />
+      <circle cx="5" cy="8.5" r="2" />
+      <path d="M2.5 17.5c0-1.8 1.3-3.2 3-3.5" stroke-linecap="round" />
+      <circle cx="19" cy="8.5" r="2" />
+      <path d="M18.5 14c1.7.3 3 1.7 3 3.5" stroke-linecap="round" />
+    </symbol>
+    <symbol id="hgi-download" viewBox="0 0 24 24">
+      <path d="M12 3v12M7 10l5 5 5-5M4 17v2a2 2 0 002 2h16a2 2 0 002-2v-2" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="hgi-google-play" viewBox="0 0 24 24">
+      <path d="M5 3.5L19 12L5 20.5V3.5Z" stroke-linejoin="round" />
+      <path d="M5 3.5L14 12M5 20.5L14 12" />
+    </symbol>
+  </defs>
+</svg>
+<div class="bg-ambient" aria-hidden="true">
+  <div class="ambient-orb orb-1"></div>
+  <div class="ambient-orb orb-2"></div>
+</div>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">
+      <img src="../assets/logo.webp" alt="Brain Rot Meter" class="nav-logo-img" width="36" height="36" />
+      <span class="nav-logo-text">Brain Rot Meter</span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../brain-rot-calculator/">Calculator</a></li>
+      <li><a href="../stages/">10 Stages</a></li>
+      <li><a href="../reel-counter-android/">Reels</a></li>
+      <li><a href="../youtube-shorts-tracker/" style="color:var(--accent);font-weight:700;">Shorts</a></li>
+      <li><a href="../blog/">Blog</a></li>
+      <li>
+        <a href="../connect.html" class="nav-link-connect">
+          <svg class="hgi hgi-sm" viewBox="0 0 24 24"><use href="#hgi-user-group"></use></svg>
+          <span>Friends</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://play.google.com/store/apps/details?id=com.ramascript.brainrotmeter" target="_blank" rel="noopener noreferrer" class="nav-cta">
+          <svg class="hgi hgi-sm" viewBox="0 0 24 24"><use href="#hgi-download"></use></svg>
+          <span>Get Free App</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+
+<header class="pillar-hero">
+  <span class="section-tag">Android Utility · Keep Long-Form YouTube</span>
+  <h1>YouTube <span class="accent">Shorts Tracker</span> for Android</h1>
+  <p>Stop feeling guilty for watching real tutorials and lectures. Brain Rot Meter ignores normal YouTube and counts only vertical Shorts swipes live on screen.</p>
+  <div class="pillar-cta-row">
+    <a href="https://play.google.com/store/apps/details?id=com.ramascript.brainrotmeter&referrer=utm_source%3Dshorts_tracker_page" target="_blank" rel="noopener noreferrer" class="btn-primary">Get Free on Google Play</a>
+    <a href="../stages/" class="btn-secondary">See 10 Brain Stages</a>
+  </div>
+</header>
+<main class="pillar-wrap">
+  <div class="pillar-grid">
+    <div class="pillar-card"><h3>Shorts-Only Detection</h3><p>Listens strictly for YouTube Shorts vertical player containers — never long-form videos or background audio.</p></div>
+    <div class="pillar-card"><h3>Platform Split Charts</h3><p>Spot whether YouTube Shorts or Instagram Reels actually drives your daily screen-time drift.</p></div>
+    <div class="pillar-card"><h3>Comment Suppression</h3><p>Opening descriptions or reading comment bottom sheets pauses counting automatically for clean numbers.</p></div>
+  </div>
+  <h2 class="pillar-section-title">Why Separate Shorts From Regular YouTube?</h2>
+  <p class="pillar-lead">Built-in YouTube "Time watched" reports combine a 45-minute Kotlin talk with 140 mindless Shorts into the same bar. Isolating vertical swipes exposes the real dopamine loop while letting useful learning stay guilt-free.</p>
+  <div class="pillar-grid">
+    <a href="../blog/track-youtube-shorts-count-android/" class="home-guide-card"><span class="home-guide-tag">Guide</span><h3>Track YouTube Shorts on Android</h3><p>Setup, accuracy tips, and daily budgets.</p><span class="home-guide-link">Read →</span></a>
+    <a href="../blog/how-to-stop-watching-youtube-shorts/" class="home-guide-card"><span class="home-guide-tag">Guide</span><h3>Cut Shorts Without Losing YouTube</h3><p>Subscriptions-first workflow and shelf fixes.</p><span class="home-guide-link">Read →</span></a>
+    <a href="../blog/instagram-reels-vs-youtube-shorts-addiction/" class="home-guide-card"><span class="home-guide-tag">Comparison</span><h3>Reels vs. Shorts Addiction</h3><p>How each algorithm hooks your brain differently.</p><span class="home-guide-link">Read →</span></a>
+  </div>
+  <section class="article-faq" id="faq"><h2>FAQs</h2><details><summary>Does Brain Rot Meter count normal horizontal YouTube videos?</summary><p>No. Detection activates strictly inside YouTube&#x27;s Shorts vertical player containers, leaving lectures, tutorials, podcasts, and music untouched.</p></details>
+<details><summary>Can I track YouTube Shorts and Instagram Reels separately?</summary><p>Yes. The Stats tab breaks down your exact split between YouTube Shorts and Instagram Reels across daily, 7-day, and 30-day charts.</p></details>
+<details><summary>Does browsing comments under a Short trigger extra counts?</summary><p>No. When YouTube&#x27;s engagement panel or bottom sheet opens, counting pauses automatically.</p></details></section>
+</main>
+
+
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-brand">
+      <img src="../assets/logo.webp" alt="Brain Rot Meter" class="footer-logo-img" width="26" height="26" loading="lazy" decoding="async" />
+      <span>Brain Rot Meter</span>
+    </div>
+    <p class="footer-tagline">Count Every Reel. Watch Your Brain Rot.</p>
+    <nav class="footer-nav">
+      <a href="../index.html">Home</a>
+      <a href="../brain-rot-calculator/">Calculator</a>
+      <a href="../stages/">10 Stages</a>
+      <a href="../reel-counter-android/">Reels Counter</a>
+      <a href="../youtube-shorts-tracker/">Shorts Tracker</a>
+      <a href="../stop-doomscrolling/">Stop Doomscrolling</a>
+      <a href="../blog/">Blog (50 Guides)</a>
+      <a href="../connect.html">Connect Friend</a>
+      <a href="../privacy.html">Privacy &amp; Terms</a>
+      <a href="../llms.txt">llms.txt</a>
+    </nav>
+    <div class="footer-meta">
+      <span>v2.0.3</span>
+      <span>•</span>
+      <span>© 2026 Brain Rot Meter · Built by <a href="https://github.com/ramascript" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600;">Ramanand Kumar (RamaScript)</a></span>
+      <span>•</span>
+      <span>All rights reserved</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function() {
+  const toggle = document.getElementById('nav-toggle');
+  const links = document.getElementById('nav-links');
+  if (toggle && links) {
+    toggle.addEventListener('click', () => links.classList.toggle('open'));
+  }
+  const nav = document.getElementById('navbar');
+  window.addEventListener('scroll', () => nav && nav.classList.toggle('scrolled', window.scrollY > 30), { passive: true });
+})();
+
+</script>
+</body>
+</html>

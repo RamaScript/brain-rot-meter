@@ -1,0 +1,5 @@
+Contact: mailto:ramascript.main@gmail.com
+Expires: 2027-12-30T00:00:00.000Z
+Preferred-Languages: en, hi
+Canonical: https://ramascript.com/brain-rot-meter/.well-known/security.txt
+Policy: https://ramascript.com/brain-rot-meter/privacy.html

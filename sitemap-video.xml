@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://ramascript.com/brain-rot-meter/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://ramascript.com/brain-rot-meter/assets/demo-poster.webp</video:thumbnail_loc>
+      <video:title>Brain Rot Meter Demo — Live Instagram Reels &amp; YouTube Shorts Counter</video:title>
+      <video:description>A 40-second demo showing Brain Rot Meter counting Instagram Reels and YouTube Shorts live with its draggable floating pill and 10 stages.</video:description>
+      <video:content_loc>https://ramascript.com/brain-rot-meter/assets/demo-reel.mp4</video:content_loc>
+      <video:duration>40</video:duration>
+      <video:publication_date>2026-12-08T00:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+</urlset>

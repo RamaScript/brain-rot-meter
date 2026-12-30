@@ -28,6 +28,8 @@ User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://ramascript.com/brain-rot-meter/sitemap.xml
+Sitemap: https://ramascript.com/brain-rot-meter/sitemap-images.xml
+Sitemap: https://ramascript.com/brain-rot-meter/sitemap-video.xml
 # RSS: https://ramascript.com/brain-rot-meter/blog/feed.xml
 # LLMs: https://ramascript.com/brain-rot-meter/llms.txt
 # LLMs Full: https://ramascript.com/brain-rot-meter/llms-full.txt
