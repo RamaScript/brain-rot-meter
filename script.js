@@ -1,6 +1,7 @@
 /* ==========================================================================
    BRAIN ROT METER — script.js
    Dynamic Simulator · Interactive 10 Stages Spotlight · Carousel · FAQ
+   Synced 1:1 with BrainStage.kt & TimeWastedCalculator.kt (v2.0.3)
    ========================================================================== */
 
 'use strict';
@@ -13,7 +14,7 @@
 
   let W, H, particles;
   const COLORS = ['#F59E0B', '#FBBF24', '#D97706', '#EA580C'];
-  const COUNT = window.innerWidth < 768 ? 25 : 55;
+  const COUNT = window.innerWidth < 768 ? 22 : 48;
 
   function resize() {
     W = canvas.width  = window.innerWidth;
@@ -105,16 +106,27 @@
 })();
 
 
-// ── 10 Brain Stages Master Data ────────────────────────
+// ── Exact Time Wasted Formula (matches TimeWastedCalculator.kt: 15s / reel) ──
+function formatEstimatedTime(count) {
+  const minutes = Math.floor((count * 15) / 60);
+  const hours = Math.floor(minutes / 60);
+  const mins = minutes % 60;
+  if (minutes === 0) return 'No time wasted yet';
+  if (hours > 0) return `~${hours}h ${mins}m lost (at 15s/reel)`;
+  return `~${mins} min lost (at 15s/reel)`;
+}
+
+
+// ── 10 Brain Stages Master Data (exact match: BrainStage.kt) ───────────────
 const STAGES_DATA = [
   {
     num: 1,
     name: 'Perfectly Healthy',
     range: '0–10 reels',
     tierText: 'STAGE 01 OF 10 · 0–10 REELS TODAY',
-    desc: 'Your brain is thriving. Natural focus is intact, attention spans are long, and cognitive vitality is at its peak. Keep it up!',
+    desc: 'Your brain is thriving. Keep it up! Natural focus is intact, attention spans stay sharp, and cognitive energy is clean.',
     count: 0,
-    img: 'assets/brains/stage1.png',
+    img: 'assets/brains/stage1.webp',
     color: '#22C55E',
     halo: 'rgba(34, 197, 94, 0.4)',
     percent: 10
@@ -124,9 +136,9 @@ const STAGES_DATA = [
     name: 'Slightly Distracted',
     range: '11–25 reels',
     tierText: 'STAGE 02 OF 10 · 11–25 REELS TODAY',
-    desc: 'A few reels won’t hurt... probably. Minor dopamine craving begins, but work concentration remains recoverable.',
+    desc: 'A few reels won’t hurt... probably. Mild dopamine pulls begin, but deep focus is still easy to reclaim.',
     count: 18,
-    img: 'assets/brains/stage2.png',
+    img: 'assets/brains/stage2.webp',
     color: '#4ADE80',
     halo: 'rgba(74, 222, 128, 0.4)',
     percent: 20
@@ -136,9 +148,9 @@ const STAGES_DATA = [
     name: 'Brain Fog',
     range: '26–50 reels',
     tierText: 'STAGE 03 OF 10 · 26–50 REELS TODAY',
-    desc: 'The brain fog has started rolling in. Reading long sentences requires rereading, and short-term working memory blurs.',
+    desc: 'The brain fog has started rolling in. Reading long text takes extra effort, and task switching feels noticeably slower.',
     count: 38,
-    img: 'assets/brains/stage3.png',
+    img: 'assets/brains/stage3.webp',
     color: '#FACC15',
     halo: 'rgba(250, 204, 21, 0.4)',
     percent: 30
@@ -148,9 +160,9 @@ const STAGES_DATA = [
     name: 'Sleepy Mode',
     range: '51–75 reels',
     tierText: 'STAGE 04 OF 10 · 51–75 REELS TODAY',
-    desc: 'Your attention span is getting sleepy. Heavy eyelids, glazed stare, and involuntary thumb swipes replace conscious browsing.',
+    desc: 'Your attention span is getting sleepy. Passive thumb swipes start replacing intentional viewing.',
     count: 65,
-    img: 'assets/brains/stage4.png',
+    img: 'assets/brains/stage4.webp',
     color: '#F59E0B',
     halo: 'rgba(245, 158, 11, 0.4)',
     percent: 40
@@ -160,9 +172,9 @@ const STAGES_DATA = [
     name: 'Overstimulated',
     range: '76–100 reels',
     tierText: 'STAGE 05 OF 10 · 76–100 REELS TODAY',
-    desc: 'Too much dopamine, not enough focus. Your mind jumps between fragmented thoughts every 3 seconds.',
+    desc: 'Too much dopamine, not enough focus. Your brain expects a new hook every few seconds.',
     count: 90,
-    img: 'assets/brains/stage5.png',
+    img: 'assets/brains/stage5.webp',
     color: '#FB923C',
     halo: 'rgba(251, 146, 60, 0.45)',
     percent: 50
@@ -172,9 +184,9 @@ const STAGES_DATA = [
     name: 'Fried',
     range: '101–150 reels',
     tierText: 'STAGE 06 OF 10 · 101–150 REELS TODAY',
-    desc: 'Officially fried. Concentration unavailable. You close Instagram only to immediately tap and reopen it by reflex.',
+    desc: 'Officially fried. Concentration unavailable. You close the app only to reopen it by muscle memory.',
     count: 130,
-    img: 'assets/brains/stage6.png',
+    img: 'assets/brains/stage6.webp',
     color: '#EA580C',
     halo: 'rgba(234, 88, 12, 0.45)',
     percent: 60
@@ -184,9 +196,9 @@ const STAGES_DATA = [
     name: 'Damaged',
     range: '151–250 reels',
     tierText: 'STAGE 07 OF 10 · 151–250 REELS TODAY',
-    desc: 'Brain damage detected. Touching grass recommended immediately. Severe dopamine burnout and time blindness in effect.',
+    desc: 'Brain damage detected. Touching grass recommended. Time blindness and restless dopamine fatigue kick in hard.',
     count: 210,
-    img: 'assets/brains/stage7.png',
+    img: 'assets/brains/stage7.webp',
     color: '#EF4444',
     halo: 'rgba(239, 68, 68, 0.5)',
     percent: 70
@@ -196,9 +208,9 @@ const STAGES_DATA = [
     name: 'Rotting',
     range: '251–400 reels',
     tierText: 'STAGE 08 OF 10 · 251–400 REELS TODAY',
-    desc: 'The rot is spreading rapidly. Half a workday spent watching strangers dance and loop 7-second audio clips.',
+    desc: 'The rot is spreading rapidly. Over an hour of rapid context switches absorbed before you notice.',
     count: 340,
-    img: 'assets/brains/stage8.png',
+    img: 'assets/brains/stage8.webp',
     color: '#DC2626',
     halo: 'rgba(220, 38, 38, 0.55)',
     percent: 80
@@ -208,9 +220,9 @@ const STAGES_DATA = [
     name: 'Critical',
     range: '401–600 reels',
     tierText: 'STAGE 09 OF 10 · 401–600 REELS TODAY',
-    desc: 'Critical condition. Seek sunlight immediately. Hours have evaporated, phone is boiling hot, eyes are dry and stinging.',
+    desc: 'Critical condition. Seek sunlight immediately. Hours have evaporated into looped 10-second clips.',
     count: 520,
-    img: 'assets/brains/stage9.png',
+    img: 'assets/brains/stage9.webp',
     color: '#E11D48',
     halo: 'rgba(225, 29, 72, 0.55)',
     percent: 90
@@ -220,30 +232,33 @@ const STAGES_DATA = [
     name: 'Dead Brain',
     range: '601+ reels',
     tierText: 'STAGE 10 OF 10 · 601+ REELS TODAY',
-    desc: 'Brain status: deceased. Scroll status: active. Consciousness uploaded. You are the content; the content is you.',
+    desc: 'Brain status: deceased. Scroll status: active. Put the phone down and let your mind breathe.',
     count: 720,
-    img: 'assets/brains/stage10.png',
+    img: 'assets/brains/stage10.webp',
     color: '#A855F7',
     halo: 'rgba(168, 85, 247, 0.6)',
     percent: 100
   },
 ];
 
-// Preload stage artwork to avoid flicker
-STAGES_DATA.forEach(s => {
-  const im = new Image();
-  im.src = s.img;
+// Lazy preload stage artwork after initial load to avoid hurting LCP
+window.addEventListener('load', () => {
+  STAGES_DATA.slice(1).forEach(s => {
+    const im = new Image();
+    im.src = s.img;
+  });
 });
 
 
 // ── Hero Simulator Engine ──────────────────────────────
 (function initSimulator() {
-  const brainImg    = document.getElementById('sim-brain-img');
-  const counterEl   = document.getElementById('sim-counter');
-  const stageNameEl = document.getElementById('sim-stage-name');
-  const stageRangeEl= document.getElementById('sim-stage-range');
-  const haloEl      = document.getElementById('sim-halo');
-  const scrubber    = document.getElementById('sim-scrubber');
+  const brainImg     = document.getElementById('sim-brain-img');
+  const counterEl    = document.getElementById('sim-counter');
+  const stageNameEl  = document.getElementById('sim-stage-name');
+  const stageRangeEl = document.getElementById('sim-stage-range');
+  const simTimeEl    = document.getElementById('sim-time-wasted');
+  const haloEl       = document.getElementById('sim-halo');
+  const scrubber     = document.getElementById('sim-scrubber');
 
   if (!brainImg || !counterEl || !stageNameEl) return;
 
@@ -271,28 +286,25 @@ STAGES_DATA.forEach(s => {
     current = idx;
     const s = STAGES_DATA[idx];
 
-    // Smooth image transition
     brainImg.style.transform = 'scale(0.9)';
     brainImg.style.opacity   = '0.4';
 
     setTimeout(() => {
       brainImg.src = s.img;
-      brainImg.alt = `Stage ${s.num}: ${s.name}`;
+      brainImg.alt = `Brain Rot Meter Stage ${s.num}: ${s.name}`;
       brainImg.style.transform = '';
       brainImg.style.opacity   = '1';
     }, 150);
 
-    // Text updates
     stageNameEl.textContent = `Stage ${s.num} · ${s.name}`;
     stageNameEl.style.color = s.color;
     if (stageRangeEl) stageRangeEl.textContent = s.range;
+    if (simTimeEl) simTimeEl.textContent = formatEstimatedTime(s.count);
 
-    // Halo glow
     if (haloEl) {
       haloEl.style.background = `radial-gradient(circle, ${s.halo} 0%, transparent 70%)`;
     }
 
-    // Pips in scrubber
     if (scrubber) {
       const pips = scrubber.querySelectorAll('.scrub-pip');
       pips.forEach((p, i) => {
@@ -339,35 +351,30 @@ STAGES_DATA.forEach(s => {
     if (idx < 0 || idx >= STAGES_DATA.length) return;
     const s = STAGES_DATA[idx];
 
-    // Image transition
     spotlightImg.style.transform = 'scale(0.92)';
     spotlightImg.style.opacity   = '0.35';
 
     setTimeout(() => {
       spotlightImg.src = s.img;
-      spotlightImg.alt = s.name;
+      spotlightImg.alt = `Stage ${s.num}: ${s.name}`;
       spotlightImg.style.transform = '';
       spotlightImg.style.opacity   = '1';
     }, 140);
 
-    // Text updates
     if (tierEl) tierEl.textContent = s.tierText;
     nameEl.textContent = s.name;
     nameEl.style.color = s.color;
     if (descEl) descEl.textContent = s.desc;
 
-    // Meter bar
     if (fillEl) {
       fillEl.style.width = `${s.percent}%`;
       fillEl.style.background = s.color;
     }
 
-    // Halo glow
     if (spotlightHalo) {
       spotlightHalo.style.background = `radial-gradient(circle, ${s.halo} 0%, transparent 70%)`;
     }
 
-    // Rail cards active state
     railCards.forEach((c, i) => {
       c.classList.toggle('active', i === idx);
     });
@@ -447,7 +454,6 @@ STAGES_DATA.forEach(s => {
   prev && prev.addEventListener('click', () => go(current - 1));
   next && next.addEventListener('click', () => go(current + 1));
 
-  // Touch swipes
   let touchStartX = 0;
   track.addEventListener('touchstart', e => {
     touchStartX = e.touches[0].clientX;
@@ -460,7 +466,6 @@ STAGES_DATA.forEach(s => {
     }
   });
 
-  // Autoplay
   let autoplay = setInterval(() => go(current + 1), 4500);
 
   [prev, next].forEach(btn => {

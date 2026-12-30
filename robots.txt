@@ -1,14 +1,11 @@
 # robots.txt for Brain Rot Meter (RamaScript)
-# https://ramascript.com/brain-rot-meter/
+# Note: Google reads robots.txt from the root domain https://ramascript.com/robots.txt
+# This file documents crawler preferences for the /brain-rot-meter/ subdirectory.
 
-# ── General Search Engine Crawlers ──
 User-agent: *
 Allow: /
-Disallow: /scratch/
 Disallow: /.git/
 
-# ── AI Crawlers & LLM Search Engines ──
-# Explicitly allowing modern AI assistants and citation engines to read the site and knowledge base:
 User-agent: GPTBot
 Allow: /
 
@@ -30,22 +27,7 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-User-agent: CCBot
-Allow: /
-
-User-agent: Amazonbot
-Allow: /
-
-User-agent: Diffbot
-Allow: /
-
-User-agent: FacebookBot
-Allow: /
-
-# ── Sitemaps & Machine-Readable Knowledge ──
 Sitemap: https://ramascript.com/brain-rot-meter/sitemap.xml
-Host: ramascript.com
-
-# LLM Knowledge Index:
-# https://ramascript.com/brain-rot-meter/llms.txt
-# https://ramascript.com/brain-rot-meter/llms-full.txt
+# RSS: https://ramascript.com/brain-rot-meter/blog/feed.xml
+# LLMs: https://ramascript.com/brain-rot-meter/llms.txt
+# LLMs Full: https://ramascript.com/brain-rot-meter/llms-full.txt

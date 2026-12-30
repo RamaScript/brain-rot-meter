@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Is Android AccessibilityService Safe for Screen-Time Apps? | Brain Rot Meter</title>
+  <meta name="description" content="Android shows a scary warning when enabling AccessibilityService. Understand what it actually means, what red flags to avoid, and how Brain Rot Meter limits scope." />
+  <meta name="author" content="Ramanand Kumar (RamaScript)" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="theme-color" content="#060608" />
+  <link rel="canonical" href="https://ramascript.com/brain-rot-meter/blog/android-accessibility-service-privacy/" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png" />
+  <link rel="manifest" href="../../manifest.webmanifest" />
+  <link rel="alternate" type="application/rss+xml" title="Brain Rot Meter Blog RSS" href="../../blog/feed.xml" />
+  <link rel="help" type="text/plain" href="../../llms.txt" title="LLM Context Index" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Brain Rot Meter" />
+  <meta property="og:url" content="https://ramascript.com/brain-rot-meter/blog/android-accessibility-service-privacy/" />
+  <meta property="og:title" content="Is Android AccessibilityService Safe for Screen-Time Apps?" />
+  <meta property="og:description" content="Android shows a scary warning when enabling AccessibilityService. Understand what it actually means, what red flags to avoid, and how Brain Rot Meter limits scope." />
+  <meta property="og:image" content="https://ramascript.com/brain-rot-meter/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="article:published_time" content="2026-12-26T08:00:00+05:30" />
+  <meta property="article:modified_time" content="2026-12-30T13:30:00+05:30" />
+  <meta property="article:section" content="Engineering &amp; Privacy" />
+  <meta property="article:author" content="Ramanand Kumar" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Is Android AccessibilityService Safe for Screen-Time Apps?" />
+  <meta name="twitter:description" content="Android shows a scary warning when enabling AccessibilityService. Understand what it actually means, what red flags to avoid, and how Brain Rot Meter limits scope." />
+  <meta name="twitter:image" content="https://ramascript.com/brain-rot-meter/og-image.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../style.css" />
+  <link rel="stylesheet" href="../../blog/blog.css" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ramascript.com/brain-rot-meter/blog/android-accessibility-service-privacy/#article",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://ramascript.com/brain-rot-meter/blog/android-accessibility-service-privacy/"
+      },
+      "headline": "Are Screen-Time Apps Using AccessibilityService Safe? Plain-English Guide",
+      "description": "Android shows a scary warning when enabling AccessibilityService. Understand what it actually means, what red flags to avoid, and how Brain Rot Meter limits scope.",
+      "image": "https://ramascript.com/brain-rot-meter/og-image.png",
+      "datePublished": "2026-12-26T08:00:00+05:30",
+      "dateModified": "2026-12-30T13:30:00+05:30",
+      "articleSection": "Engineering & Privacy",
+      "keywords": "is accessibility service safe android, accessibilityservice privacy screen time, android reel counter permission, brain rot meter accessibility",
+      "wordCount": 383,
+      "timeRequired": "PT3M",
+      "inLanguage": "en-US",
+      "author": {
+        "@type": "Person",
+        "@id": "https://ramascript.com/#ramanand",
+        "name": "Ramanand Kumar",
+        "url": "https://github.com/ramascript"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://ramascript.com/#organization",
+        "name": "RamaScript",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ramascript.com/brain-rot-meter/assets/icon-512.png"
+        }
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://ramascript.com/brain-rot-meter/blog/#blog",
+        "name": "Brain Rot Meter Blog",
+        "url": "https://ramascript.com/brain-rot-meter/blog/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ramascript.com/brain-rot-meter/blog/android-accessibility-service-privacy/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "RamaScript",
+          "item": "https://ramascript.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Brain Rot Meter",
+          "item": "https://ramascript.com/brain-rot-meter/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Blog",
+          "item": "https://ramascript.com/brain-rot-meter/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Are Screen-Time Apps Using AccessibilityService Safe? Plain-English Guide",
+          "item": "https://ramascript.com/brain-rot-meter/blog/android-accessibility-service-privacy/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ramascript.com/brain-rot-meter/blog/android-accessibility-service-privacy/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why can't a Reel counter work without AccessibilityService?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Standard Android UsageStats only reports total minutes an app stayed in the foreground — it cannot tell whether you were reading DMs, watching a 20-minute lecture, or swiping 100 Reels."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Brain Rot Meter monitor my banking or chat apps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Detection logic only inspects Instagram Reels and YouTube Shorts viewers and ignores other apps completely."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use Brain Rot Meter offline without signing in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — Guest Mode stores counts locally in Android SQLite on your device without needing an account."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden;" aria-hidden="true">
+  <defs>
+    <symbol id="hgi-user-group" viewBox="0 0 24 24">
+      <circle cx="12" cy="7" r="3" />
+      <path d="M6.5 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5" stroke-linecap="round" />
+      <circle cx="5" cy="8.5" r="2" />
+      <path d="M2.5 17.5c0-1.8 1.3-3.2 3-3.5" stroke-linecap="round" />
+      <circle cx="19" cy="8.5" r="2" />
+      <path d="M18.5 14c1.7.3 3 1.7 3 3.5" stroke-linecap="round" />
+    </symbol>
+    <symbol id="hgi-download" viewBox="0 0 24 24">
+      <path d="M12 3v12M7 10l5 5 5-5M4 17v2a2 2 0 002 2h16a2 2 0 002-2v-2" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="hgi-google-play" viewBox="0 0 24 24">
+      <path d="M5 3.5L19 12L5 20.5V3.5Z" stroke-linejoin="round" />
+      <path d="M5 3.5L14 12M5 20.5L14 12" />
+    </symbol>
+    <symbol id="hgi-search" viewBox="0 0 24 24">
+      <circle cx="11" cy="11" r="7" />
+      <path d="M20 20l-4-4" stroke-linecap="round" />
+    </symbol>
+  </defs>
+</svg>
+<div class="bg-ambient" aria-hidden="true">
+  <div class="ambient-orb orb-1"></div>
+  <div class="ambient-orb orb-2"></div>
+</div>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="../../index.html" class="nav-logo">
+      <img src="../../assets/logo.webp" alt="Brain Rot Meter" class="nav-logo-img" width="36" height="36" />
+      <span class="nav-logo-text">Brain Rot Meter</span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../../index.html#features">Features</a></li>
+      <li><a href="../../index.html#stages">10 Stages</a></li>
+      <li><a href="../../index.html#friends">Friends</a></li>
+      <li><a href="../../blog/" style="color:var(--accent);font-weight:700;">Blog</a></li>
+      <li><a href="../../index.html#faq">FAQ</a></li>
+      <li>
+        <a href="../../connect.html" class="nav-link-connect">
+          <svg class="hgi hgi-sm" viewBox="0 0 24 24"><use href="#hgi-user-group"></use></svg>
+          <span>Connect Friend</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://play.google.com/store/apps/details?id=com.ramascript.brainrotmeter" target="_blank" rel="noopener noreferrer" class="nav-cta">
+          <svg class="hgi hgi-sm" viewBox="0 0 24 24"><use href="#hgi-download"></use></svg>
+          <span>Get Free App</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<div class="article-shell">
+  <main class="article-main">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../../index.html">Home</a>
+      <span>/</span>
+      <a href="../../blog/">Blog</a>
+      <span>/</span>
+      <span>Engineering &amp; Privacy</span>
+    </nav>
+
+    <header class="article-header">
+      <div class="article-eyebrow">
+        <span class="blog-cat-badge">Engineering &amp; Privacy</span>
+        <span class="article-date">Dec 26, 2026 · 3 min read · 383 words</span>
+      </div>
+      <h1>Are Screen-Time Apps Using AccessibilityService Safe? Plain-English Guide</h1>
+      <p class="article-subtitle">Android shows a scary warning when enabling AccessibilityService. Understand what it actually means, what red flags to avoid, and how Brain Rot Meter limits scope.</p>
+      <div class="article-byline">
+        <img src="../../assets/logo.webp" alt="Ramanand Kumar" class="byline-avatar" width="40" height="40" />
+        <div>
+          <div class="byline-name">Ramanand Kumar</div>
+          <div class="byline-role">Creator of Brain Rot Meter · RamaScript</div>
+        </div>
+      </div>
+    </header>
+
+    <section class="tldr-box" aria-label="Quick Answer">
+      <div class="tldr-label">Quick Answer · TL;DR</div>
+      <p>Android shows a universal warning for every AccessibilityService because the API is powerful. Safety depends strictly on what the app does: avoid apps that ask for unrelated banking/SMS access, run ads, or hide policies. Brain Rot Meter uses AccessibilityService strictly to detect Instagram Reels and YouTube Shorts view containers and vertical swipes — never chats, passwords, or video frames.</p>
+    </section>
+
+    <article class="article-body">
+      <h2 id="why-android-displays-that-big-scary-warning">Why Android Displays That Big Scary Warning</h2>
+<p>When you toggle on <em>any</em> AccessibilityService on Android — whether a screen reader, password manager, automation app, or Reel counter — the OS displays a standardized warning about reading screen content. Android uses the same warning banner for every app because it cannot easily distinguish narrow container checks from broad monitoring.</p>
+<p>That warning is healthy caution — it reminds you to inspect <strong>who built the app</strong> and <strong>why it asks for that permission</strong>.</p>
+<h2 id="green-flags-vs-red-flags-checklist">Green Flags vs. Red Flags Checklist</h2>
+<div class="article-table-wrap"><table class="article-table">
+<thead><tr><th>Green Flags (Trustworthy)</th><th>Red Flags (Avoid)</th></tr></thead>
+<tbody>
+<tr><td>Clear plain-English disclosure before prompting</td><td>Vague "needed for optimization" copy</td></tr>
+<tr><td>Scoped strictly to supported app packages</td><td>Requests SMS, contacts, mic, or camera too</td></tr>
+<tr><td>Works in Guest Mode with local storage</td><td>Forces shady account or ad trackers</td></tr>
+<tr><td>Direct developer email &amp; transparent privacy policy</td><td>No website, fake ratings, or hidden publisher</td></tr>
+</tbody></table></div>
+<h2 id="exactly-what-brain-rot-meter-reads-and-ignores">Exactly What Brain Rot Meter Reads — And Ignores</h2>
+<ul>
+<li><strong>What it checks:</strong> Visible layout container IDs inside <code>com.instagram.android</code> (Reels viewer) and <code>com.google.android.youtube</code> (Shorts viewer), plus basic scroll transitions and comment-sheet visibility.</li>
+<li><strong>What it NEVER touches:</strong> Direct messages, keystrokes, passwords, OTPs, payment forms, banking apps, camera/microphone streams, contacts, or video frame pixels.</li>
+<li><strong>Revocable anytime:</strong> Flip one switch in <em>Android Settings → Accessibility → Brain Rot Meter</em> to turn detection off immediately.</li>
+</ul>
+<p>Read the complete legal disclosure in our <a href="../../privacy.html">Privacy Policy &amp; Terms</a>.</p>
+    </article>
+
+    <aside class="article-cta">
+      <img src="../../assets/logo.webp" alt="Brain Rot Meter App" width="72" height="72" loading="lazy" decoding="async" />
+      <div>
+        <h3>See Your Real Daily Reel Count</h3>
+        <p>Free Android floating overlay for Instagram Reels &amp; YouTube Shorts. 10 stages, Guest Mode local SQLite privacy, zero ads, and optional 6-character friend leaderboards.</p>
+        <div class="article-cta-btns">
+          <a href="https://play.google.com/store/apps/details?id=com.ramascript.brainrotmeter" target="_blank" rel="noopener noreferrer" class="btn-primary">
+            <svg class="hgi hgi-sm" viewBox="0 0 24 24"><use href="#hgi-google-play"></use></svg>
+            <span>Get Free on Google Play</span>
+          </a>
+          <a href="../../connect.html" class="btn-secondary">Compare With Friends</a>
+        </div>
+      </div>
+    </aside>
+
+    <section class="article-faq" id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <details>
+  <summary>Why can&#x27;t a Reel counter work without AccessibilityService?</summary>
+  <p>Standard Android UsageStats only reports total minutes an app stayed in the foreground — it cannot tell whether you were reading DMs, watching a 20-minute lecture, or swiping 100 Reels.</p>
+</details>
+<details>
+  <summary>Does Brain Rot Meter monitor my banking or chat apps?</summary>
+  <p>No. Detection logic only inspects Instagram Reels and YouTube Shorts viewers and ignores other apps completely.</p>
+</details>
+<details>
+  <summary>Can I use Brain Rot Meter offline without signing in?</summary>
+  <p>Yes — Guest Mode stores counts locally in Android SQLite on your device without needing an account.</p>
+</details>
+    </section>
+  </main>
+
+  <aside class="article-sidebar">
+    <div class="toc-card">
+      <div class="toc-title">On This Page</div>
+      <ul class="toc-list">
+        <li><a href="#why-android-displays-that-big-scary-warning">Why Android Displays That Big Scary Warning</a></li>
+<li><a href="#green-flags-vs-red-flags-checklist">Green Flags vs. Red Flags Checklist</a></li>
+<li><a href="#exactly-what-brain-rot-meter-reads-and-ignores">Exactly What Brain Rot Meter Reads — And Ignores</a></li>
+        <li><a href="#faq">Frequently Asked Questions</a></li>
+      </ul>
+    </div>
+
+    <div class="sidebar-app-card">
+      <img src="../../assets/brains/stage6.webp" alt="Brain Rot Meter Stage 6: Fried" width="58" height="44" loading="lazy" decoding="async" />
+      <h3>How Cooked Are You?</h3>
+      <p>Track Instagram Reels &amp; YouTube Shorts live across 10 stages. 100% free, zero ads.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.ramascript.brainrotmeter" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width:100%;font-size:0.86rem;padding:0.7rem 1rem;">Download App</a>
+    </div>
+  </aside>
+</div>
+
+<section class="related-section">
+  <h2>Keep Reading</h2>
+  <div class="related-grid">
+    <a href="../five-minute-lru-deduplication-explained/" class="blog-card">
+  <div class="blog-card-meta">
+    <span class="blog-cat-badge">Engineering &amp; Privacy</span>
+    <span class="blog-read-time">3 min read</span>
+  </div>
+  <h3>How 5-Minute Sliding-Window Deduplication Prevents Double-Counted Reels</h3>
+  <p>Scroll back up to show a friend a funny Reel? See how ValidationGate&#x27;s 5-minute LRU cache and 750ms dwell check keep daily counts rock-solid.</p>
+  <div class="blog-card-footer">
+    <span>Oct 25, 2026</span>
+    <span class="blog-read-link">Read Guide →</span>
+  </div>
+</a>
+<a href="../screen-time-stats-that-matter-vs-vanity/" class="blog-card">
+  <div class="blog-card-meta">
+    <span class="blog-cat-badge">Engineering &amp; Privacy</span>
+    <span class="blog-read-time">3 min read</span>
+  </div>
+  <h3>Reels Counted vs. Total Screen Time: Which Metric Changes Habits?</h3>
+  <p>Most people stare at 6h 42m total screen time and change nothing. Learn which 3 behavioral metrics actually reveal where your focus leaks.</p>
+  <div class="blog-card-footer">
+    <span>Oct 16, 2026</span>
+    <span class="blog-read-link">Read Guide →</span>
+  </div>
+</a>
+<a href="../instagram-reels-vs-youtube-shorts-addiction/" class="blog-card">
+  <div class="blog-card-meta">
+    <span class="blog-cat-badge">Reel Tracking</span>
+    <span class="blog-read-time">3 min read</span>
+  </div>
+  <h3>Instagram Reels vs. YouTube Shorts: Which Hijacks Attention More?</h3>
+  <p>Compare how Instagram Reels and YouTube Shorts algorithms trap attention differently — social loops vs. curiosity rabbit holes — and how to track both.</p>
+  <div class="blog-card-footer">
+    <span>Dec 17, 2026</span>
+    <span class="blog-read-link">Read Guide →</span>
+  </div>
+</a>
+<a href="../short-form-video-attention-span/" class="blog-card">
+  <div class="blog-card-meta">
+    <span class="blog-cat-badge">Brain Rot Science</span>
+    <span class="blog-read-time">3 min read</span>
+  </div>
+  <h3>Do Reels and Shorts Shrink Your Attention Span? What We Know</h3>
+  <p>Separate hype from nuance: how heavy short-form video use shapes patience, sustained reading, and boredom tolerance — and practical ways to rebuild deep focus.</p>
+  <div class="blog-card-footer">
+    <span>Dec 16, 2026</span>
+    <span class="blog-read-link">Read Guide →</span>
+  </div>
+</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-brand">
+      <img src="../../assets/logo.webp" alt="Brain Rot Meter" class="footer-logo-img" width="26" height="26" loading="lazy" decoding="async" />
+      <span>Brain Rot Meter</span>
+    </div>
+    <p class="footer-tagline">Count Every Reel. Watch Your Brain Rot.</p>
+    <nav class="footer-nav">
+      <a href="../../index.html">Home</a>
+      <a href="../../index.html#stages">10 Stages</a>
+      <a href="../../blog/">Blog (50 Guides)</a>
+      <a href="../../blog/feed.xml">RSS Feed</a>
+      <a href="../../connect.html">Connect Friend</a>
+      <a href="../../privacy.html">Privacy &amp; Terms</a>
+      <a href="../../llms.txt">llms.txt</a>
+      <a href="mailto:ramascript.main@gmail.com">Contact</a>
+    </nav>
+    <div class="footer-meta">
+      <span>v2.0.3</span>
+      <span>•</span>
+      <span>© 2026 Brain Rot Meter · Built by <a href="https://github.com/ramascript" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600;">Ramanand Kumar (RamaScript)</a></span>
+      <span>•</span>
+      <span>All rights reserved</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function() {
+  const bar = document.getElementById('reading-progress');
+  window.addEventListener('scroll', () => {
+    const h = document.documentElement;
+    const scrolled = (h.scrollTop / (h.scrollHeight - h.clientHeight || 1)) * 100;
+    if (bar) bar.style.width = Math.min(100, Math.max(0, scrolled)) + '%';
+  }, { passive: true });
+  const toggle = document.getElementById('nav-toggle');
+  const links = document.getElementById('nav-links');
+  if (toggle && links) {
+    toggle.addEventListener('click', () => links.classList.toggle('open'));
+  }
+  const nav = document.getElementById('navbar');
+  window.addEventListener('scroll', () => nav && nav.classList.toggle('scrolled', window.scrollY > 30), { passive: true });
+})();
+</script>
+</body>
+</html>

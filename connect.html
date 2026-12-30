@@ -8,10 +8,13 @@
       name="description"
       content="A friend challenged you to connect on Brain Rot Meter! Compare your daily Instagram Reels and YouTube Shorts screen rot in real time across 10 stages."
     />
-    <meta name="keywords" content="connect friend code, brain rot meter friend invite, compare reel screen time, instagram reels battle, youtube shorts leaderboard, ramascript, ramanand kumar" />
     <meta name="author" content="Ramanand Kumar (RamaScript)" />
     <meta name="theme-color" content="#060608" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
     <link rel="canonical" href="https://ramascript.com/brain-rot-meter/connect.html" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
@@ -501,7 +504,7 @@
 
     <div class="card">
       <div class="brand-wrap">
-        <img src="assets/logo.png" alt="Brain Rot Meter" class="brand-logo-img" />
+        <img src="assets/logo.webp" alt="Brain Rot Meter" class="brand-logo-img" width="54" height="54" />
       </div>
 
       <h1 id="title-text">Connect on Brain Rot Meter</h1>
@@ -571,7 +574,9 @@
         <svg class="hgi hgi-sm" viewBox="0 0 24 24"><use href="#hgi-arrow-left"></use></svg>
         <span>Back to Brain Rot Meter Home</span>
       </a>
-      <div style="margin-top: 14px; display: flex; justify-content: center; align-items: center; gap: 10px; font-size: 11px; font-family: var(--font-mono); color: var(--text-dim);">
+      <div style="margin-top: 14px; display: flex; justify-content: center; align-items: center; gap: 10px; font-size: 11px; font-family: var(--font-mono); color: var(--text-dim); flex-wrap: wrap;">
+        <a href="blog/" style="color: var(--text-dim); text-decoration: none;">Blog</a>
+        <span>•</span>
         <a href="privacy.html" style="color: var(--text-dim); text-decoration: none;">Privacy Policy</a>
         <span>•</span>
         <a href="llms.txt" style="color: var(--text-dim); text-decoration: none;">llms.txt</a>
@@ -645,7 +650,7 @@
           }
           const inviterAvatarNode = document.getElementById("inviter-avatar");
           if (inviterAvatarNode) {
-            inviterAvatarNode.innerHTML = `<img src="assets/brains/stage${stageInt}.png" alt="Stage ${stageInt}" />`;
+            inviterAvatarNode.innerHTML = `<img src="assets/brains/stage${stageInt}.webp" alt="Stage ${stageInt}" width="46" height="46" />`;
           }
         }
         inviterStatusNode.textContent = statusText;

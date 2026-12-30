@@ -4,13 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Brain Rot Meter — Real-Time Instagram Reels &amp; YouTube Shorts Counter</title>
-  <meta name="description" content="Count every Instagram Reel &amp; YouTube Short in real time with a floating HUD. Track cognitive deterioration across 10 stages, compete on friend leaderboards, and stop doomscrolling. 100% on-device privacy." />
-  <meta name="keywords" content="brain rot meter, reel counter, track instagram reels, youtube shorts tracker, short-form video counter, screen time tracker, digital wellbeing android, instagram reel addiction, stop doomscrolling, how many reels do i watch, friends reel leaderboard, ramanand kumar, ramascript" />
+  <meta name="description" content="Count every Instagram Reel &amp; YouTube Short in real time with a floating Android overlay. Track 10 brain rot stages, compare with friends, and stop doomscrolling. Free, zero ads, local-first." />
   <meta name="author" content="Ramanand Kumar (RamaScript)" />
   <meta name="publisher" content="RamaScript" />
   <meta name="theme-color" content="#060608" />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <link rel="canonical" href="https://ramascript.com/brain-rot-meter/" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="preload" as="image" type="image/webp" href="assets/brains/stage1.webp" />
 
   <!-- LLM & AI Search Discoverability -->
   <link rel="help" type="text/plain" href="llms.txt" title="LLM Context Index" />
@@ -22,7 +26,7 @@
   <meta property="og:site_name" content="Brain Rot Meter" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:title" content="Brain Rot Meter — Real-Time Reels &amp; Shorts Counter" />
-  <meta property="og:description" content="Face your daily doomscrolling in real time. Floating counter overlay, 10-stage neural mascot deterioration, and anonymous friend leaderboards. Free &amp; 100% private." />
+  <meta property="og:description" content="Count every Instagram Reel &amp; YouTube Short in real time. Floating counter overlay, 10 brain rot stages, and 6-character friend leaderboards. Free, zero ads, local-first." />
   <meta property="og:image" content="https://ramascript.com/brain-rot-meter/og-image.png" />
   <meta property="og:image:secure_url" content="https://ramascript.com/brain-rot-meter/og-image.png" />
   <meta property="og:image:type" content="image/png" />
@@ -34,7 +38,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://ramascript.com/brain-rot-meter/" />
   <meta name="twitter:title" content="Brain Rot Meter — Real-Time Reels &amp; Shorts Counter" />
-  <meta name="twitter:description" content="Count every Instagram Reel &amp; YouTube Short in real time. Visual 10-stage brain decay mascot + friend battle leaderboards." />
+  <meta name="twitter:description" content="Count every Instagram Reel &amp; YouTube Short in real time. Visual 10-stage brain mascot + friend battle leaderboards. Free &amp; zero ads." />
   <meta name="twitter:image" content="https://ramascript.com/brain-rot-meter/og-image.png" />
   <meta name="twitter:image:alt" content="Brain Rot Meter — Real-Time Instagram Reels &amp; YouTube Shorts Counter" />
 
@@ -53,23 +57,16 @@
         "@id": "https://ramascript.com/brain-rot-meter/#app",
         "name": "Brain Rot Meter",
         "alternateName": ["BrainRotMeter", "Brain Rot Tracker", "Reel Counter"],
-        "operatingSystem": "Android",
+        "operatingSystem": "Android 8.0+",
+        "softwareVersion": "2.0.3",
         "applicationCategory": "HealthApplication",
         "applicationSubCategory": "Productivity & Screen Time",
-        "description": "Real-time Instagram Reels and YouTube Shorts counter. Features a live floating HUD overlay, 10-stage neural deterioration mascot, and peer accountability leaderboards with 100% on-device privacy.",
+        "description": "Real-time Instagram Reels and YouTube Shorts counter for Android. Features a draggable floating pill overlay, 10 brain rot stages (0–601+ reels), home screen widget, Guest Mode local tracking, and optional friend leaderboards with 6-character codes.",
         "offers": {
           "@type": "Offer",
           "price": "0",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "ratingCount": "320",
-          "reviewCount": "185",
-          "bestRating": "5",
-          "worstRating": "1"
         },
         "author": {
           "@type": "Person",
@@ -85,14 +82,28 @@
           "Automatic Instagram Reels Swipe Counter",
           "Automatic YouTube Shorts Swipe Counter",
           "Draggable Floating Pill Overlay",
-          "10-Stage Neural Progression Mascot",
-          "Anonymous 6-Character Friend Leaderboards",
-          "Save Me Cooldown & Breathing Intervention",
-          "100% Local On-Device Accessibility Architecture",
-          "Zero Third-Party Ads or Telemetry"
+          "10-Stage Brain Progression Mascot (0 to 601+ reels)",
+          "5-Minute Sliding-Window Deduplication & 750ms Dwell Filter",
+          "Platform Comparison & Daily/Weekly/30-Day Charts",
+          "Home Screen App Widget",
+          "Optional Friend Leaderboards with 6-Character Codes & Shareable Faceoff Cards",
+          "Guest Mode Local On-Device SQLite Storage",
+          "Midnight Auto-Reset & Pause Counting Control",
+          "Zero Third-Party Ads or Subscriptions"
         ],
         "image": "https://ramascript.com/brain-rot-meter/og-image.png",
         "screenshot": "https://ramascript.com/brain-rot-meter/og-image.png"
+      },
+      {
+        "@type": "VideoObject",
+        "@id": "https://ramascript.com/brain-rot-meter/#demo-video",
+        "name": "Brain Rot Meter Demo — Live Instagram Reels & YouTube Shorts Counter",
+        "description": "A 40-second demo showing Brain Rot Meter counting Instagram Reels and YouTube Shorts in real time with its floating pill overlay and 10 brain rot stages.",
+        "thumbnailUrl": "https://ramascript.com/brain-rot-meter/assets/demo-poster.webp",
+        "uploadDate": "2026-12-08T00:00:00+05:30",
+        "duration": "PT40S",
+        "contentUrl": "https://ramascript.com/brain-rot-meter/assets/demo-reel.mp4",
+        "embedUrl": "https://ramascript.com/brain-rot-meter/#demo"
       },
       {
         "@type": "Organization",
@@ -107,7 +118,7 @@
         },
         "sameAs": [
           "https://github.com/ramascript",
-          "https://github.com/RamaScript/brain-rot-meter"
+          "https://github.com/ramascript/brain-rot-meter"
         ]
       },
       {
@@ -123,7 +134,7 @@
         "url": "https://github.com/ramascript",
         "sameAs": [
           "https://github.com/ramascript",
-          "https://github.com/RamaScript/brain-rot-meter"
+          "https://github.com/ramascript/brain-rot-meter"
         ],
         "knowsAbout": [
           "Android Architecture",
@@ -159,7 +170,7 @@
             "name": "What are the 10 Brain Rot stages?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Brain Rot Meter tracks 10 calibrated stages of daily short-form video consumption: Stage 1 Healthy (0–30 reels), Stage 2 Aware (31–60), Stage 3 Distracted (61–100), Stage 4 Slipping (101–150), Stage 5 Numb (151–220), Stage 6 Fried (221–300), Stage 7 Melted (301–400), Stage 8 Toxic (401–500), Stage 9 Cooked (501–600), and Stage 10 Dead Brain (601+ reels)."
+              "text": "Brain Rot Meter tracks 10 calibrated stages of daily short-form video consumption: Stage 1 Perfectly Healthy (0–10 reels), Stage 2 Slightly Distracted (11–25), Stage 3 Brain Fog (26–50), Stage 4 Sleepy Mode (51–75), Stage 5 Overstimulated (76–100), Stage 6 Fried (101–150), Stage 7 Damaged (151–250), Stage 8 Rotting (251–400), Stage 9 Critical (401–600), and Stage 10 Dead Brain (601+ reels). It resets daily at midnight."
             }
           },
           {
@@ -183,7 +194,7 @@
             "name": "Does the app capture or record personal messages or videos?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Brain Rot Meter operates with a strict 100% on-device architecture. It never reads keystrokes, personal messages, passwords, or video content. It detects only the physical swipe gesture and container type locally inside your phone."
+              "text": "No. Scroll counting runs entirely on-device using Android AccessibilityService to detect Instagram Reels and YouTube Shorts view containers and vertical swipes. It never reads keystrokes, personal messages, passwords, or video frames. Guest Mode keeps all counts in local SQLite storage; signing in is only needed if you opt into the Friends Leaderboard."
             }
           },
           {
@@ -426,7 +437,7 @@
   <nav class="navbar" id="navbar">
     <div class="nav-inner">
       <a href="#" class="nav-logo">
-        <img src="assets/logo.png" alt="Brain Rot Meter" class="nav-logo-img" />
+        <img src="assets/logo.webp" alt="Brain Rot Meter" class="nav-logo-img" width="36" height="36" />
         <span class="nav-logo-text">Brain Rot Meter</span>
       </a>
 
@@ -439,9 +450,8 @@
         <li><a href="#stages">10 Stages</a></li>
         <li><a href="#friends">Friends</a></li>
         <li><a href="#how-it-works">How It Works</a></li>
-        <li><a href="#stats">Stats</a></li>
+        <li><a href="blog/">Blog</a></li>
         <li><a href="#faq">FAQ</a></li>
-        <li><a href="#about">About</a></li>
         <li>
           <a href="connect.html" class="nav-link-connect">
             <svg class="hgi hgi-sm" viewBox="0 0 24 24"><use href="#hgi-user-group"></use></svg>
@@ -521,7 +531,7 @@
 
         <div class="mascot-stage">
           <div class="mascot-halo" id="sim-halo"></div>
-          <img id="sim-brain-img" src="assets/brains/stage1.png" alt="Brain Stage Visual" class="hero-brain-img" />
+          <img id="sim-brain-img" src="assets/brains/stage1.webp" alt="Brain Rot Meter Stage 1: Perfectly Healthy" class="hero-brain-img" width="494" height="369" fetchpriority="high" />
         </div>
 
         <div class="sim-stats-row">
@@ -530,10 +540,11 @@
             <div class="sim-counter-unit">reels watched today</div>
           </div>
           <div class="sim-stage-info">
-            <div class="sim-stage-name" id="sim-stage-name">Stage 1 · Healthy</div>
+            <div class="sim-stage-name" id="sim-stage-name">Stage 1 · Perfectly Healthy</div>
             <div class="sim-stage-range" id="sim-stage-range">0–10 reels</div>
           </div>
         </div>
+        <div class="sim-time-wasted" id="sim-time-wasted">No time wasted yet</div>
 
         <!-- Interactive 10-pip scrubber -->
         <div class="sim-scrubber" id="sim-scrubber">
@@ -635,13 +646,13 @@
     <div class="stages-spotlight reveal">
       <div class="spotlight-visual">
         <div class="spotlight-halo" id="spotlight-halo"></div>
-        <img id="spotlight-img" src="assets/brains/stage1.png" alt="Stage 1: Perfectly Healthy" class="spotlight-img" />
+        <img id="spotlight-img" src="assets/brains/stage1.webp" alt="Stage 1: Perfectly Healthy" class="spotlight-img" width="494" height="369" loading="lazy" decoding="async" />
       </div>
 
       <div class="spotlight-info">
         <div class="spotlight-tier" id="spotlight-tier">STAGE 01 OF 10 · 0–10 REELS TODAY</div>
         <h3 class="spotlight-name" id="spotlight-name">Perfectly Healthy</h3>
-        <p class="spotlight-desc" id="spotlight-desc">Your brain is thriving. Natural focus is intact, attention spans are long, and cognitive vitality is at its peak. Keep it up!</p>
+        <p class="spotlight-desc" id="spotlight-desc">Your brain is thriving. Keep it up! Natural focus is intact, attention spans stay sharp, and cognitive energy is clean.</p>
         
         <div class="spotlight-meter-bar">
           <div class="spotlight-meter-fill" id="spotlight-fill" style="width: 10%;"></div>
@@ -652,52 +663,52 @@
     <!-- 10 Horizontal Stage Navigation Rail -->
     <div class="stages-rail reveal">
       <div class="stage-pip-card active" onclick="setSpotlightStage(0)">
-        <img src="assets/brains/stage1.png" alt="Stage 1" class="stage-pip-thumb" />
+        <img src="assets/brains/stage1.webp" alt="Stage 1: Perfectly Healthy" class="stage-pip-thumb" width="70" height="52" loading="lazy" decoding="async" />
         <span class="stage-pip-num">S1 · 0-10</span>
         <span class="stage-pip-name">Healthy</span>
       </div>
       <div class="stage-pip-card" onclick="setSpotlightStage(1)">
-        <img src="assets/brains/stage2.png" alt="Stage 2" class="stage-pip-thumb" />
+        <img src="assets/brains/stage2.webp" alt="Stage 2: Slightly Distracted" class="stage-pip-thumb" width="70" height="52" loading="lazy" decoding="async" />
         <span class="stage-pip-num">S2 · 11-25</span>
         <span class="stage-pip-name">Distracted</span>
       </div>
       <div class="stage-pip-card" onclick="setSpotlightStage(2)">
-        <img src="assets/brains/stage3.png" alt="Stage 3" class="stage-pip-thumb" />
+        <img src="assets/brains/stage3.webp" alt="Stage 3: Brain Fog" class="stage-pip-thumb" width="70" height="52" loading="lazy" decoding="async" />
         <span class="stage-pip-num">S3 · 26-50</span>
         <span class="stage-pip-name">Brain Fog</span>
       </div>
       <div class="stage-pip-card" onclick="setSpotlightStage(3)">
-        <img src="assets/brains/stage4.png" alt="Stage 4" class="stage-pip-thumb" />
+        <img src="assets/brains/stage4.webp" alt="Stage 4: Sleepy Mode" class="stage-pip-thumb" width="70" height="52" loading="lazy" decoding="async" />
         <span class="stage-pip-num">S4 · 51-75</span>
         <span class="stage-pip-name">Sleepy</span>
       </div>
       <div class="stage-pip-card" onclick="setSpotlightStage(4)">
-        <img src="assets/brains/stage5.png" alt="Stage 5" class="stage-pip-thumb" />
+        <img src="assets/brains/stage5.webp" alt="Stage 5: Overstimulated" class="stage-pip-thumb" width="70" height="52" loading="lazy" decoding="async" />
         <span class="stage-pip-num">S5 · 76-100</span>
         <span class="stage-pip-name">Overstim</span>
       </div>
       <div class="stage-pip-card" onclick="setSpotlightStage(5)">
-        <img src="assets/brains/stage6.png" alt="Stage 6" class="stage-pip-thumb" />
+        <img src="assets/brains/stage6.webp" alt="Stage 6: Fried" class="stage-pip-thumb" width="70" height="52" loading="lazy" decoding="async" />
         <span class="stage-pip-num">S6 · 101-150</span>
         <span class="stage-pip-name">Fried</span>
       </div>
       <div class="stage-pip-card" onclick="setSpotlightStage(6)">
-        <img src="assets/brains/stage7.png" alt="Stage 7" class="stage-pip-thumb" />
+        <img src="assets/brains/stage7.webp" alt="Stage 7: Damaged" class="stage-pip-thumb" width="70" height="52" loading="lazy" decoding="async" />
         <span class="stage-pip-num">S7 · 151-250</span>
         <span class="stage-pip-name">Damaged</span>
       </div>
       <div class="stage-pip-card" onclick="setSpotlightStage(7)">
-        <img src="assets/brains/stage8.png" alt="Stage 8" class="stage-pip-thumb" />
+        <img src="assets/brains/stage8.webp" alt="Stage 8: Rotting" class="stage-pip-thumb" width="70" height="52" loading="lazy" decoding="async" />
         <span class="stage-pip-num">S8 · 251-400</span>
         <span class="stage-pip-name">Rotting</span>
       </div>
       <div class="stage-pip-card" onclick="setSpotlightStage(8)">
-        <img src="assets/brains/stage9.png" alt="Stage 9" class="stage-pip-thumb" />
+        <img src="assets/brains/stage9.webp" alt="Stage 9: Critical" class="stage-pip-thumb" width="70" height="52" loading="lazy" decoding="async" />
         <span class="stage-pip-num">S9 · 401-600</span>
         <span class="stage-pip-name">Critical</span>
       </div>
       <div class="stage-pip-card" onclick="setSpotlightStage(9)">
-        <img src="assets/brains/stage10.png" alt="Stage 10" class="stage-pip-thumb" />
+        <img src="assets/brains/stage10.webp" alt="Stage 10: Dead Brain" class="stage-pip-thumb" width="70" height="52" loading="lazy" decoding="async" />
         <span class="stage-pip-num">S10 · 601+</span>
         <span class="stage-pip-name">Dead Brain</span>
       </div>
@@ -927,6 +938,36 @@
     </div>
   </section>
 
+  <!-- DEMO VIDEO SHOWCASE -->
+  <section id="demo">
+    <div class="video-showcase reveal">
+      <div class="video-frame">
+        <video controls playsinline preload="none" poster="assets/demo-poster.webp" width="540" height="960" aria-label="Brain Rot Meter 40-second demo video">
+          <source src="assets/demo-reel.mp4" type="video/mp4" />
+          Your browser does not support HTML5 video.
+        </video>
+      </div>
+      <div class="video-copy">
+        <span class="section-tag">
+          <svg class="hgi hgi-sm" viewBox="0 0 24 24"><use href="#hgi-youtube"></use></svg>
+          40-Second App Demo
+        </span>
+        <h3>See Every Swipe <span class="accent">Count Live.</span></h3>
+        <p>Unlike passive screen-time reports that show up a week too late, Brain Rot Meter wakes up inside Instagram Reels and YouTube Shorts the moment you start scrolling.</p>
+        <ul class="video-points">
+          <li><svg class="hgi hgi-sm" style="color: var(--primary);" viewBox="0 0 24 24"><use href="#hgi-check"></use></svg> Draggable floating pill overlay stays out of your way</li>
+          <li><svg class="hgi hgi-sm" style="color: var(--primary);" viewBox="0 0 24 24"><use href="#hgi-check"></use></svg> 750ms dwell filter + 5-min LRU deduplication stops false counts</li>
+          <li><svg class="hgi hgi-sm" style="color: var(--primary);" viewBox="0 0 24 24"><use href="#hgi-check"></use></svg> Comment sheets suppressed automatically while reading replies</li>
+          <li><svg class="hgi hgi-sm" style="color: var(--primary);" viewBox="0 0 24 24"><use href="#hgi-check"></use></svg> Free on Android 8.0+ with zero ads or subscriptions</li>
+        </ul>
+        <a href="https://play.google.com/store/apps/details?id=com.ramascript.brainrotmeter" target="_blank" rel="noopener noreferrer" class="btn-primary">
+          <svg class="hgi" viewBox="0 0 24 24"><use href="#hgi-google-play"></use></svg>
+          <span>Try It Free on Google Play</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- SCREENSHOTS / CAROUSEL -->
   <section id="screenshots">
     <div class="section-header reveal">
@@ -949,11 +990,11 @@
                 <svg class="hgi hgi-sm" viewBox="0 0 24 24"><use href="#hgi-battery"></use></svg>
               </div>
               <div class="mock-app-title">
-                <img src="assets/logo.png" alt="Logo" class="mock-logo" />
+                <img src="assets/logo.webp" alt="Brain Rot Meter logo" class="mock-logo" width="22" height="22" loading="lazy" decoding="async" />
                 <span>Brain Rot Meter</span>
               </div>
               <div class="mock-mascot-box">
-                <img src="assets/brains/stage3.png" alt="Brain Fog" class="mock-mascot-img" />
+                <img src="assets/brains/stage3.webp" alt="Stage 3: Brain Fog" class="mock-mascot-img" width="140" height="107" loading="lazy" decoding="async" />
               </div>
               <div class="mock-reels-count">Today: <strong>47 reels</strong></div>
               <div class="mock-stage-badge">
@@ -1108,7 +1149,7 @@
           <span class="faq-icon"><svg class="hgi" viewBox="0 0 24 24"><use href="#hgi-chevron-down"></use></svg></span>
         </button>
         <div class="faq-answer">
-          <p>The 10 stages range from Stage 1 Healthy (0–30 reels) through Stage 6 Fried (221–300 reels) to Stage 10 Dead Brain (601+ reels). Each stage reflects your daily consumption, shifts the floating HUD mascot's color and expression, and resets automatically every night at midnight.</p>
+          <p>The 10 stages run from Stage 1 Perfectly Healthy (0–10 reels), Stage 2 Slightly Distracted (11–25), Stage 3 Brain Fog (26–50), Stage 4 Sleepy Mode (51–75), Stage 5 Overstimulated (76–100), Stage 6 Fried (101–150), Stage 7 Damaged (151–250), Stage 8 Rotting (251–400), Stage 9 Critical (401–600), to Stage 10 Dead Brain (601+ reels). Your count resets automatically every midnight.</p>
         </div>
       </div>
 
@@ -1141,7 +1182,7 @@
           <span class="faq-icon"><svg class="hgi" viewBox="0 0 24 24"><use href="#hgi-chevron-down"></use></svg></span>
         </button>
         <div class="faq-answer">
-          <p>No. Brain Rot Meter operates with a strict 100% on-device architecture. It never reads keystrokes, personal messages, passwords, or video content. It detects only the physical swipe gesture and container type locally inside your phone.</p>
+          <p>No. Scroll counting runs on-device using Android AccessibilityService to inspect supported Instagram Reels and YouTube Shorts view containers. It never reads keystrokes, personal messages, passwords, or video frames. Guest Mode keeps counts in local SQLite storage; signing in is only needed if you opt into the Friends Leaderboard.</p>
         </div>
       </div>
 
@@ -1158,6 +1199,64 @@
     </div>
   </section>
 
+  <!-- FEATURED GUIDES / BLOG HUB TEASER -->
+  <section id="guides">
+    <div class="section-header reveal">
+      <span class="section-tag">
+        <svg class="hgi hgi-sm" viewBox="0 0 24 24"><use href="#hgi-sparkles"></use></svg>
+        Knowledge Base · 50 Guides
+      </span>
+      <h2>Learn To Beat <span class="accent">The Algorithm.</span></h2>
+      <p>Deep, practical guides on counting reels, brain rot psychology, stopping doomscrolling, student focus, friend accountability, and Android privacy.</p>
+    </div>
+
+    <div class="home-guides-grid reveal">
+      <a href="blog/how-to-count-instagram-reels-watched/" class="home-guide-card">
+        <span class="home-guide-tag">Reel Tracking</span>
+        <h3>How to Count How Many Instagram Reels You Watch Per Day</h3>
+        <p>Why Instagram hides your swipe count — and how to track every reel accurately on Android without sacrificing privacy.</p>
+        <span class="home-guide-link">Read Guide →</span>
+      </a>
+      <a href="blog/what-is-brain-rot-science-explained/" class="home-guide-card">
+        <span class="home-guide-tag">Brain Rot Science</span>
+        <h3>What Is "Brain Rot"? The Psychology Behind Short-Form Overload</h3>
+        <p>How rapid context switches and variable rewards exhaust working memory — and what actually restores mental clarity.</p>
+        <span class="home-guide-link">Read Guide →</span>
+      </a>
+      <a href="blog/how-to-stop-scrolling-instagram-reels/" class="home-guide-card">
+        <span class="home-guide-tag">Stop Doomscrolling</span>
+        <h3>How to Stop Scrolling Instagram Reels (Without Deleting IG)</h3>
+        <p>Realistic friction habits, live awareness cues, and a step-by-step system that works even if you need Instagram for work.</p>
+        <span class="home-guide-link">Read Guide →</span>
+      </a>
+      <a href="blog/stop-reels-while-studying-students/" class="home-guide-card">
+        <span class="home-guide-tag">Focus &amp; Study</span>
+        <h3>How Students Can Stop Scrolling Reels During Exam Prep</h3>
+        <p>Protect study blocks, fix the "one quick break" trap, and track daily swipe budgets before exams arrive.</p>
+        <span class="home-guide-link">Read Guide →</span>
+      </a>
+      <a href="blog/friend-reel-leaderboard-challenge/" class="home-guide-card">
+        <span class="home-guide-tag">Accountability</span>
+        <h3>How to Run a Weekly "Lowest Reel Count" Challenge With Friends</h3>
+        <p>Turn doomscrolling awareness into a friendly game using anonymous 6-character codes and daily check-ins.</p>
+        <span class="home-guide-link">Read Guide →</span>
+      </a>
+      <a href="blog/how-brain-rot-meter-counts-reels/" class="home-guide-card">
+        <span class="home-guide-tag">Engineering &amp; Privacy</span>
+        <h3>Behind the Code: How Brain Rot Meter Counts Reels Accurately</h3>
+        <p>Deep dive into container detection, comment suppression, 750ms dwell filtering, and 5-minute LRU deduplication.</p>
+        <span class="home-guide-link">Read Guide →</span>
+      </a>
+    </div>
+
+    <div class="home-guides-cta reveal">
+      <a href="blog/" class="btn-secondary btn-large">
+        <span>Browse All 50 Guides</span>
+        <svg class="hgi" viewBox="0 0 24 24"><use href="#hgi-arrow-right"></use></svg>
+      </a>
+    </div>
+  </section>
+
   <!-- ABOUT THE MAKER & RAMASCRIPT -->
   <section class="creator-section" id="about">
     <div class="section-header reveal">
@@ -1171,7 +1270,7 @@
 
     <div class="creator-card reveal">
       <div class="creator-avatar">
-        <img src="assets/logo.png" alt="Ramanand Kumar - RamaScript Founder" class="creator-img" />
+        <img src="assets/logo.webp" alt="Ramanand Kumar - RamaScript Founder" class="creator-img" width="100" height="100" loading="lazy" decoding="async" />
       </div>
       <div class="creator-bio">
         <h3>Ramanand Kumar</h3>
@@ -1183,8 +1282,8 @@
           <a href="https://github.com/ramascript" target="_blank" rel="noopener noreferrer" class="creator-link">
             <span>GitHub Profile</span>
           </a>
-          <a href="https://github.com/RamaScript/brain-rot-meter" target="_blank" rel="noopener noreferrer" class="creator-link">
-            <span>Open Repository</span>
+          <a href="https://github.com/ramascript/brain-rot-meter" target="_blank" rel="noopener noreferrer" class="creator-link">
+            <span>Website Repository</span>
           </a>
           <a href="mailto:ramascript.main@gmail.com" class="creator-link">
             <span>Contact Developer</span>
@@ -1198,7 +1297,7 @@
   <section class="download-section" id="download">
     <div class="download-halo"></div>
     <div class="download-card reveal">
-      <img src="assets/logo.png" alt="Brain Rot Meter" class="download-app-icon" />
+      <img src="assets/logo.webp" alt="Brain Rot Meter" class="download-app-icon" width="88" height="88" loading="lazy" decoding="async" />
       <h2>Ready To Face<br/><span class="accent">The Numbers?</span></h2>
       <p>Your brain is already counting. Now you can see the truth.</p>
 
@@ -1251,7 +1350,7 @@
       <p>Brain Rot Meter employs the Android <code>AccessibilityService</code> API strictly to recognize container transitions and vertical swipe gestures within supported short-form video players (Instagram Reels and YouTube Shorts). The Accessibility Service runs entirely in a sandboxed environment on your local device. <strong>It NEVER reads, logs, stores, captures, or transmits personal messages, chats, passwords, form entries, credentials, camera/microphone streams, or video content.</strong> Enabling this service is completely voluntary and can be revoked at any time via Android System Settings.</p>
 
       <h3>3. Data Collection &amp; Optional Cloud Sync</h3>
-      <p>All core counters, platform splits (Instagram vs YouTube), daily milestones, and stage calculations are processed and stored exclusively in your device's local database. When you voluntarily use the Friends Leaderboard, only minimal non-personally identifiable operational tokens (a randomly generated 6-character friend code, chosen nickname, and aggregate reel counter) are synchronized via secure Google Cloud Firestore. No email address, telephone number, real name, or device IMEI is ever requested or stored.</p>
+      <p>In Guest Mode, all core counters, platform splits (Instagram vs YouTube), daily milestones, and stage calculations stay exclusively in your device's local SQLite database. If you voluntarily sign in (Email or Google via Firebase Authentication) to join the Friends Leaderboard, your account display profile, 6-character friend code, and aggregate reel counts sync securely via Google Cloud Firestore. Crash diagnostics use Firebase Crashlytics to fix bugs. We never sell user data or run third-party ads.</p>
 
       <h3>4. Disclaimer of Warranties ("AS IS" &amp; "AS AVAILABLE")</h3>
       <p>Brain Rot Meter and this website are provided strictly on an <strong>“AS IS”</strong> and <strong>“AS AVAILABLE”</strong> basis without warranties of any kind, whether express, statutory, or implied, including but not limited to merchantability, fitness for a particular purpose, non-infringement, or continuous uptime. RamaScript makes no guarantee that reel detection will remain uninterrupted or compatible with future third-party application UI updates.</p>
@@ -1277,7 +1376,7 @@
   <footer class="site-footer">
     <div class="footer-content">
       <div class="footer-brand">
-        <img src="assets/logo.png" alt="Brain Rot Meter" class="footer-logo-img" />
+        <img src="assets/logo.webp" alt="Brain Rot Meter" class="footer-logo-img" width="26" height="26" loading="lazy" decoding="async" />
         <span>Brain Rot Meter</span>
       </div>
       <p class="footer-tagline">Count Every Reel. Watch Your Brain Rot.</p>
@@ -1286,6 +1385,8 @@
         <a href="#features">Features</a>
         <a href="#stages">10 Stages</a>
         <a href="#friends">Friends</a>
+        <a href="#demo">Demo</a>
+        <a href="blog/">Blog (50 Guides)</a>
         <a href="#about">About Maker</a>
         <a href="connect.html">Connect Friend</a>
         <a href="privacy.html">Privacy &amp; Terms</a>
@@ -1294,7 +1395,7 @@
       </nav>
 
       <div class="footer-meta">
-        <span>v1.0.0</span>
+        <span>v2.0.3</span>
         <span>•</span>
         <span>© 2026 Brain Rot Meter · Built by <a href="https://github.com/ramascript" target="_blank" rel="noopener" style="color: var(--accent); font-weight: 600;">Ramanand Kumar (RamaScript)</a></span>
         <span>•</span>

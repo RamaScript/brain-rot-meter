@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Brain Rot Meter Blog</title>
+    <link>https://ramascript.com/brain-rot-meter/blog/</link>
+    <atom:link href="https://ramascript.com/brain-rot-meter/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <description>50 practical guides on counting Instagram Reels &amp; YouTube Shorts, brain rot science, stopping doomscrolling, and Android privacy.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 30 Dec 2026 13:30:00 +0530</lastBuildDate>
+    <item>
+      <title>How to Stop Mindlessly Scrolling Instagram Reels (Without Deleting IG)</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/how-to-stop-scrolling-instagram-reels/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/how-to-stop-scrolling-instagram-reels/</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Stop Doomscrolling</category>
+      <description>Need Instagram for DMs, friends, or work? Use these practical steps — live reel tracking, DM-only habits, and subtle friction — to stop endless Reels scrolling.</description>
+    </item>
+    <item>
+      <title>How to Count How Many Instagram Reels You Watch Per Day</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/how-to-count-instagram-reels-watched/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/how-to-count-instagram-reels-watched/</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Reel Tracking</category>
+      <description>Instagram shows total minutes, not how many Reels you actually swiped. Learn how to count every Instagram Reel automatically on Android with local-first privacy.</description>
+    </item>
+    <item>
+      <title>What Is &#x27;Brain Rot&#x27;? The Psychology Behind Short-Form Overload</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/what-is-brain-rot-science-explained/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/what-is-brain-rot-science-explained/</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Brain Rot Science</category>
+      <description>Brain rot isn&#x27;t literal tissue decay — it&#x27;s real cognitive fatigue from rapid context switches and variable rewards. Learn what happens and how to reverse it.</description>
+    </item>
+    <item>
+      <title>How to Track YouTube Shorts Watched on Android (Real-Time)</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/track-youtube-shorts-count-android/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/track-youtube-shorts-count-android/</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Reel Tracking</category>
+      <description>YouTube tracks watch time, not Shorts swipes. Here is how to count every YouTube Short you watch live on Android and separate useful YouTube from Shorts traps.</description>
+    </item>
+    <item>
+      <title>Are Screen-Time Apps Using AccessibilityService Safe? Plain-English Guide</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/android-accessibility-service-privacy/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/android-accessibility-service-privacy/</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Engineering &amp; Privacy</category>
+      <description>Android shows a scary warning when enabling AccessibilityService. Understand what it actually means, what red flags to avoid, and how Brain Rot Meter limits scope.</description>
+    </item>
+    <item>
+      <title>How to Cut Down YouTube Shorts Without Losing Useful YouTube</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/how-to-stop-watching-youtube-shorts/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/how-to-stop-watching-youtube-shorts/</guid>
+      <pubDate>Fri, 25 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Stop Doomscrolling</category>
+      <description>Love YouTube tutorials and podcasts but hate losing hours to Shorts? Here is how to avoid the Shorts shelf, track swipes live, and stay intentional.</description>
+    </item>
+    <item>
+      <title>10 Signs of Brain Rot From Reels &amp; Shorts (Self-Check)</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/brain-rot-symptoms-self-check/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/brain-rot-symptoms-self-check/</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Brain Rot Science</category>
+      <description>Recognize the subtle everyday signs that short-form video is draining your focus — from reflex app reopening to 2x playback impatience — plus how to reset.</description>
+    </item>
+    <item>
+      <title>Android Digital Wellbeing vs. Real-Time Reel Counter: What Works?</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/digital-wellbeing-vs-reel-counter/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/digital-wellbeing-vs-reel-counter/</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Reel Tracking</category>
+      <description>Compare Android Digital Wellbeing app timers against a real-time floating Reel counter overlay. Discover why counting swipes changes habits faster than minutes.</description>
+    </item>
+    <item>
+      <title>The 7-Day Reel Detox Challenge: A Realistic Daily Reduction Plan</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/7-day-reel-detox-challenge/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/7-day-reel-detox-challenge/</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Stop Doomscrolling</category>
+      <description>Skip unrealistic all-or-nothing bans. Follow this 7-day Reel &amp; Shorts detox blueprint using baseline tracking, gradual daily caps, and calm evening swaps.</description>
+    </item>
+    <item>
+      <title>How Many Reels a Day Is Too Many? The 10-Stage Scale Explained</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/how-many-reels-is-too-many/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/how-many-reels-is-too-many/</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Reel Tracking</category>
+      <description>Is watching 30, 100, or 300 Reels a day normal? Break down daily short-form video volume across all 10 Brain Rot Meter stages with estimated time lost.</description>
+    </item>
+    <item>
+      <title>Inside the Infinite Scroll Dopamine Loop: Why One Reel Turns Into 100</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/dopamine-loop-infinite-scroll/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/dopamine-loop-infinite-scroll/</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Brain Rot Science</category>
+      <description>Understand variable reward prediction, removed stopping cues, and why willpower alone loses against algorithmic vertical feeds — plus how to interrupt the loop.</description>
+    </item>
+    <item>
+      <title>Why a Floating Counter Overlay Beats Hidden Screen Time Reports</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/floating-screen-time-overlay-android/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/floating-screen-time-overlay-android/</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Reel Tracking</category>
+      <description>Hidden weekly screen-time charts rarely stop doomscrolling. Learn the behavioral science behind a live floating counter pill overlay on Android.</description>
+    </item>
+    <item>
+      <title>30-Day Dopamine Reset for Short-Form Video Addicts (No Extremes)</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/30-day-dopamine-reset-plan/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/30-day-dopamine-reset-plan/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Stop Doomscrolling</category>
+      <description>Rebuild deep focus, calmer mornings, and better sleep across 4 structured weeks — without abandoning work, friends, or modern technology.</description>
+    </item>
+    <item>
+      <title>Instagram Reels vs. YouTube Shorts: Which Hijacks Attention More?</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/instagram-reels-vs-youtube-shorts-addiction/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/instagram-reels-vs-youtube-shorts-addiction/</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Reel Tracking</category>
+      <description>Compare how Instagram Reels and YouTube Shorts algorithms trap attention differently — social loops vs. curiosity rabbit holes — and how to track both.</description>
+    </item>
+    <item>
+      <title>Do Reels and Shorts Shrink Your Attention Span? What We Know</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/short-form-video-attention-span/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/short-form-video-attention-span/</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Brain Rot Science</category>
+      <description>Separate hype from nuance: how heavy short-form video use shapes patience, sustained reading, and boredom tolerance — and practical ways to rebuild deep focus.</description>
+    </item>
+    <item>
+      <title>Behind the Code: How Brain Rot Meter Counts Reels With Zero False Positives</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/how-brain-rot-meter-counts-reels/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/how-brain-rot-meter-counts-reels/</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Engineering &amp; Privacy</category>
+      <description>Engineering deep dive into Kotlin detectors, view-container matching, comment-sheet suppression, ghost-ID filtering, 750ms dwell timing, and SQLite persistence.</description>
+    </item>
+    <item>
+      <title>How to Calculate Exact Hours Lost to Reels &amp; Shorts Every Year</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/calculate-time-wasted-on-reels/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/calculate-time-wasted-on-reels/</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Reel Tracking</category>
+      <description>See the honest yearly math behind 50, 100, 200, or 400 daily Reels using Brain Rot Meter&#x27;s conservative 15-second-per-swipe formula — and reclaim full weeks.</description>
+    </item>
+    <item>
+      <title>How to Break the Habit of Checking Reels First Thing in the Morning</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/morning-scroll-habit-fix/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/morning-scroll-habit-fix/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Stop Doomscrolling</category>
+      <description>Opening Reels within 3 minutes of waking hijacks your whole day&#x27;s focus threshold. Use these simple physical changes to reclaim calm, clear mornings.</description>
+    </item>
+    <item>
+      <title>What Is Popcorn Brain? Causes, Symptoms &amp; Practical Fixes</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/popcorn-brain-meaning-and-fixes/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/popcorn-brain-meaning-and-fixes/</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Brain Rot Science</category>
+      <description>Feel like your thoughts pop from tab to tab every 3 seconds? Learn what popcorn brain means, how Reels &amp; notifications feed it, and 6 practical ways to calm down.</description>
+    </item>
+    <item>
+      <title>Best Free Apps to Track &amp; Stop Doomscrolling on Android (2026)</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/best-free-doomscrolling-tracker-android/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/best-free-doomscrolling-tracker-android/</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Reel Tracking</category>
+      <description>Compare the top free Android approaches to stop doomscrolling — system Digital Wellbeing, app blockers, grayscale tools, and real-time Reel/Short counters.</description>
+    </item>
+    <item>
+      <title>Build a No-Scroll Night Routine to Stop Watching Reels in Bed</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/nighttime-phone-routine-better-sleep/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/nighttime-phone-routine-better-sleep/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Stop Doomscrolling</category>
+      <description>Replace late-night doomscrolling with a calm, practical 30-minute wind-down routine that fits real life — plus bedtime Android settings that help.</description>
+    </item>
+    <item>
+      <title>Why You Can&#x27;t Remember the Last 10 Reels You Just Watched</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/why-you-cant-remember-last-10-reels/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/why-you-cant-remember-last-10-reels/</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Brain Rot Science</category>
+      <description>Watched 50 Reels and remembered almost zero? Understand working memory overload, missing consolidation pauses, and how to watch intentionally again.</description>
+    </item>
+    <item>
+      <title>12 Practical Friction Tricks That Make Doomscrolling Boring</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/friction-tricks-to-stop-doomscrolling/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/friction-tricks-to-stop-doomscrolling/</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Stop Doomscrolling</category>
+      <description>Apps remove every ounce of friction to keep you swiping. Add just 2–3 seconds of smart friction back with these 12 practical, zero-cost Android tweaks.</description>
+    </item>
+    <item>
+      <title>Revenge Bedtime Procrastination &amp; Late-Night Reels: Break the Loop</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/revenge-bedtime-procrastination-reels/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/revenge-bedtime-procrastination-reels/</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Brain Rot Science</category>
+      <description>Stay up past midnight watching Shorts even when exhausted? Understand revenge bedtime procrastination and build a realistic night off-ramp that actually works.</description>
+    </item>
+    <item>
+      <title>Does Grayscale Mode Actually Stop Reel Addiction? Honest Test</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/grayscale-mode-vs-reel-counter/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/grayscale-mode-vs-reel-counter/</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Stop Doomscrolling</category>
+      <description>Grayscale is popular digital-wellbeing advice — does it actually stop Instagram Reels and YouTube Shorts? Compare strengths, blind spots, and the best combo.</description>
+    </item>
+    <item>
+      <title>Time Blindness While Scrolling: Why 5 Minutes Becomes 2 Hours</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/time-blindness-doomscrolling/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/time-blindness-doomscrolling/</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Brain Rot Science</category>
+      <description>Learn why full-screen vertical apps warp time perception, hide clocks, and erase session boundaries — and how visible external cues restore accurate time sense.</description>
+    </item>
+    <item>
+      <title>25 Five-Minute Alternatives When Your Brain Demands a Reel</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/replace-doomscrolling-healthy-habits/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/replace-doomscrolling-healthy-habits/</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Stop Doomscrolling</category>
+      <description>Don&#x27;t leave an empty void when you quit scrolling. Pick from 25 fast, practical 5-minute swaps for work breaks, waiting lines, and restless evenings.</description>
+    </item>
+    <item>
+      <title>Why You Feel Mental Fog After Scrolling (And How Fast It Clears)</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/brain-fog-after-scrolling-phone/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/brain-fog-after-scrolling-phone/</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0530</pubDate>
+      <category>Brain Rot Science</category>
+      <description>Finish a Reels session feeling hazy, heavy-eyed, and unmotivated? Learn the real triggers behind post-scroll brain fog and a 10-minute reset protocol.</description>
+    </item>
+    <item>
+      <title>How Students Can Stop Scrolling Reels During Exam Prep</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/stop-reels-while-studying-students/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/stop-reels-while-studying-students/</guid>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 +0530</pubDate>
+      <category>Focus &amp; Study</category>
+      <description>Every 5-minute Reel break destroys retention before exams. Use this practical student playbook — out-of-reach phones, daily budgets, and live tracking.</description>
+    </item>
+    <item>
+      <title>Why an Accountability Partner Beats Solo Willpower for Screen Time</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/accountability-partner-stop-doomscrolling/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/accountability-partner-stop-doomscrolling/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:00:00 +0530</pubDate>
+      <category>Accountability</category>
+      <description>Private habits stay invisible; shared numbers shift behavior instantly. Learn how to pick the right screen-time buddy and run quick zero-shame check-ins.</description>
+    </item>
+    <item>
+      <title>Local-First vs. Cloud Screen-Time Apps: Why On-Device Matters</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/local-first-vs-cloud-screen-time-apps/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/local-first-vs-cloud-screen-time-apps/</guid>
+      <pubDate>Fri, 27 Nov 2026 08:00:00 +0530</pubDate>
+      <category>Engineering &amp; Privacy</category>
+      <description>Compare local-first on-device trackers against cloud-dependent productivity apps across privacy, offline reliability, latency, and long-term data ownership.</description>
+    </item>
+    <item>
+      <title>Why Taking a &#x27;5-Minute Reel Break&#x27; Ruins Your Pomodoro Session</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/pomodoro-break-reel-trap/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/pomodoro-break-reel-trap/</guid>
+      <pubDate>Thu, 26 Nov 2026 08:00:00 +0530</pubDate>
+      <category>Focus &amp; Study</category>
+      <description>The Pomodoro Technique works only if your 5-minute break actually rests your brain. Discover why Reels do the opposite and what to do during breaks instead.</description>
+    </item>
+    <item>
+      <title>How to Run a Weekly &#x27;Lowest Reel Count&#x27; Challenge With Friends</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/friend-reel-leaderboard-challenge/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/friend-reel-leaderboard-challenge/</guid>
+      <pubDate>Tue, 24 Nov 2026 08:00:00 +0530</pubDate>
+      <category>Accountability</category>
+      <description>Turn cutting doomscrolling into a fun group game with your friends or college crew. Use these simple scoring rules, rewards, and fair tiebreakers.</description>
+    </item>
+    <item>
+      <title>How Short-Form Video Breaks Deep Work for Software Developers</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/developers-focus-short-form-video/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/developers-focus-short-form-video/</guid>
+      <pubDate>Mon, 23 Nov 2026 08:00:00 +0530</pubDate>
+      <category>Focus &amp; Study</category>
+      <description>Waiting for Gradle builds or CI pipelines? Turning compile gaps into Reels checks shreds mental context trees. Here is how engineers protect deep flow.</description>
+    </item>
+    <item>
+      <title>Why Brain Rot Meter Has Zero Ads, No Paywalls, and No Subscriptions</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/why-brain-rot-meter-is-free-no-ads/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/why-brain-rot-meter-is-free-no-ads/</guid>
+      <pubDate>Sat, 21 Nov 2026 08:00:00 +0530</pubDate>
+      <category>Engineering &amp; Privacy</category>
+      <description>Most anti-doomscrolling apps sell annual subscriptions or slap ads onto focus screens. Here is the philosophy behind keeping Brain Rot Meter free and ad-free.</description>
+    </item>
+    <item>
+      <title>Short-Form Video Traps &amp; Focus Strategies for Easily Distracted Minds</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/adhd-and-short-form-video-scroll/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/adhd-and-short-form-video-scroll/</guid>
+      <pubDate>Fri, 20 Nov 2026 08:00:00 +0530</pubDate>
+      <category>Focus &amp; Study</category>
+      <description>Why fast-switching feeds hit novelty-seeking minds extra hard — and gentle, shame-free strategies (external cues, live counters, body doubling) that help.</description>
+    </item>
+    <item>
+      <title>The No-Scroll Dinner &amp; Roommate Pact: Simple Rules That Stick</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/roommates-couple-screen-time-pact/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/roommates-couple-screen-time-pact/</guid>
+      <pubDate>Thu, 19 Nov 2026 08:00:00 +0530</pubDate>
+      <category>Accountability</category>
+      <description>Tired of eating dinner while everyone stares at Reels? Set up a painless 3-rule roommate or couples pact that brings real conversation back.</description>
+    </item>
+    <item>
+      <title>How to Rebuild Your Book Reading Habit After Months of Reels</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/recover-reading-habit-after-reels/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/recover-reading-habit-after-reels/</guid>
+      <pubDate>Tue, 17 Nov 2026 08:00:00 +0530</pubDate>
+      <category>Focus &amp; Study</category>
+      <description>Used to devour books, now can&#x27;t finish two pages without checking your phone? Rebuild reading endurance step by step after heavy short-form scrolling.</description>
+    </item>
+    <item>
+      <title>How to Share Your Daily Reel Count With Friends for Real Accountability</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/how-to-share-reel-stats-without-cringe/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/how-to-share-reel-stats-without-cringe/</guid>
+      <pubDate>Sun, 15 Nov 2026 08:00:00 +0530</pubDate>
+      <category>Accountability</category>
+      <description>Use Brain Rot Meter&#x27;s branded Faceoff image cards and private invite links to turn self-roasting daily counts into genuine accountability (and laughs).</description>
+    </item>
+    <item>
+      <title>The Hidden Context-Switching Tax of &#x27;Quick&#x27; 15-Second Videos</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/context-switching-cost-micro-videos/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/context-switching-cost-micro-videos/</guid>
+      <pubDate>Sat, 14 Nov 2026 08:00:00 +0530</pubDate>
+      <category>Focus &amp; Study</category>
+      <description>Every quick Reel check charges a hidden reload fee on your attention. Learn why 20 minutes of micro-videos costs far more energy than 20 minutes of calm focus.</description>
+    </item>
+    <item>
+      <title>Healthy Gamification vs. Toxic Streaks in Digital Wellbeing Apps</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/gamify-digital-wellbeing-healthy-way/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/gamify-digital-wellbeing-healthy-way/</guid>
+      <pubDate>Thu, 12 Nov 2026 08:00:00 +0530</pubDate>
+      <category>Accountability</category>
+      <description>Why brittle streaks and XP rewards often make you open your phone even more — and how honest daily resets gamify focus without trapping you.</description>
+    </item>
+    <item>
+      <title>Exam Week Digital Wellbeing Blueprint: Cut Reels by 80%</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/exam-week-screen-time-blueprint/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/exam-week-screen-time-blueprint/</guid>
+      <pubDate>Wed, 11 Nov 2026 08:00:00 +0530</pubDate>
+      <category>Focus &amp; Study</category>
+      <description>High-stakes exam coming up in 7–14 days? Follow this crisp digital hygiene checklist to protect memory, sleep, and calm focus without total isolation.</description>
+    </item>
+    <item>
+      <title>How We Built a Lightweight, Battery-Friendly Floating Overlay on Android</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/battery-friendly-overlay-service-android/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/battery-friendly-overlay-service-android/</guid>
+      <pubDate>Mon, 09 Nov 2026 08:00:00 +0530</pubDate>
+      <category>Engineering &amp; Privacy</category>
+      <description>Learn how Brain Rot Meter avoids heavy polling and screen recording — keeping AccessibilityService, ForegroundService, and the floating pill fast and light.</description>
+    </item>
+    <item>
+      <title>Working From Home Without Losing 2 Hours a Day to Shorts</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/remote-work-doomscrolling-fixes/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/remote-work-doomscrolling-fixes/</guid>
+      <pubDate>Sun, 08 Nov 2026 08:00:00 +0530</pubDate>
+      <category>Focus &amp; Study</category>
+      <description>No coworkers glancing at your screen makes WFH scrolling dangerously easy. Use these practical desk, phone, and lunch rules to reclaim 2 hours a day.</description>
+    </item>
+    <item>
+      <title>Surviving Late-Night Reels in College Hostels &amp; Dorms</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/college-hostel-digital-detox-guide/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/college-hostel-digital-detox-guide/</guid>
+      <pubDate>Sat, 07 Nov 2026 08:00:00 +0530</pubDate>
+      <category>Accountability</category>
+      <description>Hostel corridors never sleep, and 2 AM doomscrolling hits students hardest. Practical dorm-friendly habits to fix sleep, attendance, and energy.</description>
+    </item>
+    <item>
+      <title>Why Anonymous Friend Codes Beat Contact Syncing for Privacy</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/anonymous-6-char-friend-codes/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/anonymous-6-char-friend-codes/</guid>
+      <pubDate>Wed, 04 Nov 2026 08:00:00 +0530</pubDate>
+      <category>Accountability</category>
+      <description>Why hand over your entire phonebook just to compare habits with 3 friends? See how Brain Rot Meter&#x27;s 6-character code system keeps social tracking private.</description>
+    </item>
+    <item>
+      <title>How to Set Up a 30-Day Friends Screen-Time Scoreboard</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/30-day-friends-no-scroll-scoreboard/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/30-day-friends-no-scroll-scoreboard/</guid>
+      <pubDate>Fri, 30 Oct 2026 08:00:00 +0530</pubDate>
+      <category>Accountability</category>
+      <description>Ready for a full-month accountability reset with friends? Use this plug-and-play template — kickoff rules, weekly checkpoints, and milestone badges.</description>
+    </item>
+    <item>
+      <title>How 5-Minute Sliding-Window Deduplication Prevents Double-Counted Reels</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/five-minute-lru-deduplication-explained/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/five-minute-lru-deduplication-explained/</guid>
+      <pubDate>Sun, 25 Oct 2026 08:00:00 +0530</pubDate>
+      <category>Engineering &amp; Privacy</category>
+      <description>Scroll back up to show a friend a funny Reel? See how ValidationGate&#x27;s 5-minute LRU cache and 750ms dwell check keep daily counts rock-solid.</description>
+    </item>
+    <item>
+      <title>Reels Counted vs. Total Screen Time: Which Metric Changes Habits?</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/screen-time-stats-that-matter-vs-vanity/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/screen-time-stats-that-matter-vs-vanity/</guid>
+      <pubDate>Fri, 16 Oct 2026 08:00:00 +0530</pubDate>
+      <category>Engineering &amp; Privacy</category>
+      <description>Most people stare at 6h 42m total screen time and change nothing. Learn which 3 behavioral metrics actually reveal where your focus leaks.</description>
+    </item>
+    <item>
+      <title>Complete Setup Guide: Install &amp; Calibrate Brain Rot Meter on Android</title>
+      <link>https://ramascript.com/brain-rot-meter/blog/brain-rot-meter-setup-guide-android/</link>
+      <guid isPermaLink="true">https://ramascript.com/brain-rot-meter/blog/brain-rot-meter-setup-guide-android/</guid>
+      <pubDate>Thu, 08 Oct 2026 08:00:00 +0530</pubDate>
+      <category>Engineering &amp; Privacy</category>
+      <description>Step-by-step walkthrough to install Brain Rot Meter (v2.0.3), grant Accessibility &amp; overlay permissions cleanly, add the widget, and invite friends.</description>
+    </item>
+  </channel>
+</rss>

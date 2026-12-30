@@ -12,7 +12,10 @@
   <meta name="theme-color" content="#060608" />
 
   <!-- Canonical URL -->
-  <link rel="canonical" href="https://ramascript.com/brain-rot-meter/privacy" />
+  <link rel="canonical" href="https://ramascript.com/brain-rot-meter/privacy.html" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
 
   <!-- LLM Context Autodiscovery -->
   <link rel="help" type="text/plain" href="https://ramascript.com/brain-rot-meter/llms.txt" title="LLM Knowledge Graph" />
@@ -20,10 +23,10 @@
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Privacy Policy &amp; Terms — Brain Rot Meter" />
-  <meta property="og:description" content="Official Privacy Policy and Developer Terms for Brain Rot Meter by RamaScript. Local-first reel tracking with zero tracking servers." />
-  <meta property="og:url" content="https://ramascript.com/brain-rot-meter/privacy" />
+  <meta property="og:description" content="Official Privacy Policy and Developer Terms for Brain Rot Meter by RamaScript. Local-first reel tracking with zero ads." />
+  <meta property="og:url" content="https://ramascript.com/brain-rot-meter/privacy.html" />
   <meta property="og:site_name" content="Brain Rot Meter" />
-  <meta property="og:image" content="https://ramascript.com/brain-rot-meter/assets/og-image.png" />
+  <meta property="og:image" content="https://ramascript.com/brain-rot-meter/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Brain Rot Meter Privacy Policy and Developer Terms" />
@@ -32,7 +35,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Privacy Policy &amp; Terms — Brain Rot Meter" />
   <meta name="twitter:description" content="Official Privacy Policy and Developer Terms for Brain Rot Meter by RamaScript." />
-  <meta name="twitter:image" content="https://ramascript.com/brain-rot-meter/assets/og-image.png" />
+  <meta name="twitter:image" content="https://ramascript.com/brain-rot-meter/og-image.png" />
 
   <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
@@ -41,8 +44,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://ramascript.com/brain-rot-meter/privacy#webpage",
-        "url": "https://ramascript.com/brain-rot-meter/privacy",
+        "@id": "https://ramascript.com/brain-rot-meter/privacy.html#webpage",
+        "url": "https://ramascript.com/brain-rot-meter/privacy.html",
         "name": "Privacy Policy & Terms of Service — Brain Rot Meter",
         "description": "Official Privacy Policy and Terms of Service for Brain Rot Meter. Learn how our local-first tracking works, our Accessibility Service disclosure, and developer terms.",
         "isPartOf": {
@@ -52,13 +55,13 @@
           "url": "https://ramascript.com/brain-rot-meter/"
         },
         "breadcrumb": {
-          "@id": "https://ramascript.com/brain-rot-meter/privacy#breadcrumb"
+          "@id": "https://ramascript.com/brain-rot-meter/privacy.html#breadcrumb"
         },
         "inLanguage": "en-US"
       },
       {
         "@type": "BreadcrumbList",
-        "@id": "https://ramascript.com/brain-rot-meter/privacy#breadcrumb",
+        "@id": "https://ramascript.com/brain-rot-meter/privacy.html#breadcrumb",
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -70,7 +73,7 @@
             "@type": "ListItem",
             "position": 2,
             "name": "Privacy & Terms",
-            "item": "https://ramascript.com/brain-rot-meter/privacy"
+            "item": "https://ramascript.com/brain-rot-meter/privacy.html"
           }
         ]
       }
@@ -262,7 +265,7 @@
   <nav class="navbar" id="navbar">
     <div class="nav-inner">
       <a href="index.html" class="nav-logo">
-        <img src="assets/logo.png" alt="Brain Rot Meter" class="nav-logo-img" />
+        <img src="assets/logo.webp" alt="Brain Rot Meter" class="nav-logo-img" width="36" height="36" />
         <span class="nav-logo-text">Brain Rot Meter</span>
       </a>
 
@@ -283,7 +286,7 @@
         <span>Official Legal Terms</span>
       </div>
       <h1 class="legal-title">Privacy Policy &amp; Terms of Service</h1>
-      <p class="legal-sub">Effective Date: October 1, 2026 · Last Updated: October 2026 · Developer: RamaScript</p>
+      <p class="legal-sub">Effective Date: October 1, 2026 · Last Updated: December 30, 2026 · Developer: RamaScript</p>
     </div>
 
     <div class="legal-card">
@@ -309,17 +312,17 @@
       </ul>
 
       <h2>4. Data Storage &amp; Processing (Local-First Architecture)</h2>
-      <p>All core counters, platform breakdowns (Instagram vs YouTube), daily historical logs, active session timers, and stage achievements are saved exclusively to your device's private application storage (Android Room Database / Encrypted DataStore). This data remains strictly on your device and is not uploaded to our servers during standard offline use.</p>
+      <p>All core counters, platform breakdowns (Instagram vs YouTube), daily historical logs, and stage calculations are saved exclusively to your device's private application storage (native Android SQLite database <code>brainrot_counts.db</code> and local SharedPreferences). In Guest Mode, this data remains strictly on your device and is never uploaded to our servers.</p>
 
-      <h2>5. Optional Cloud Leaderboard (Friends Sync)</h2>
-      <p>If you choose to use the optional <strong>Friends Leaderboard</strong> feature, the App synchronizes minimal non-personally identifiable operational tokens with our cloud database (Google Cloud Firestore):</p>
+      <h2>5. Optional Cloud Leaderboard &amp; Authentication (Friends Sync)</h2>
+      <p>If you choose to sign in (via Email/Password or Google Sign-In using <strong>Firebase Authentication</strong>) to unlock the optional <strong>Friends Leaderboard</strong>, the App synchronizes minimal account and leaderboard data with Google Cloud Firestore:</p>
       <ul>
+        <li>Your Firebase authentication identifier, display name, and account email (for sign-in/verification only, never shown publicly or sold).</li>
         <li>A randomly generated 6-character alphanumeric friend code.</li>
-        <li>A custom display nickname of your choice.</li>
-        <li>Your current daily reel count and calculated brain stage (Stages 1 through 10).</li>
+        <li>Your daily reel count, platform split, and calculated brain stage (Stages 1 through 10).</li>
         <li>A timestamp of last activity.</li>
       </ul>
-      <p><strong>No personal identifiers:</strong> We do NOT collect your email address, phone number, real name, device IMEI, Android ID, or GPS location for the Friends feature. You can disconnect or cease syncing at any time.</p>
+      <p><strong>No sensitive tracking data:</strong> We do NOT collect phone numbers, contacts, GPS location, or video content. We also use <strong>Firebase Crashlytics</strong> solely to diagnose crashes and improve stability. You can use Guest Mode to stay completely local, or sign out/disconnect at any time.</p>
 
       <h2>6. No Sale or Monetization of User Data</h2>
       <p>RamaScript does not sell, rent, monetize, trade, or transfer your usage statistics or scroll records to third-party data brokers, advertising networks, or marketing companies. We believe your digital habit data belongs solely to you.</p>
@@ -369,7 +372,7 @@
   <footer class="site-footer">
     <div class="footer-content">
       <div class="footer-brand">
-        <img src="assets/logo.png" alt="Brain Rot Meter" class="footer-logo-img" />
+        <img src="assets/logo.webp" alt="Brain Rot Meter" class="footer-logo-img" width="26" height="26" loading="lazy" decoding="async" />
         <span>Brain Rot Meter</span>
       </div>
       <p class="footer-tagline">Count Every Reel. Watch Your Brain Rot.</p>
@@ -378,6 +381,7 @@
         <a href="index.html#features">Features</a>
         <a href="index.html#stages">10 Stages</a>
         <a href="index.html#friends">Friends</a>
+        <a href="blog/">Blog (50 Guides)</a>
         <a href="index.html#about">About Maker</a>
         <a href="connect.html">Connect Friend</a>
         <a href="privacy.html">Privacy &amp; Terms</a>
@@ -386,7 +390,7 @@
       </nav>
 
       <div class="footer-meta">
-        <span>v1.0.0</span>
+        <span>v2.0.3</span>
         <span>•</span>
         <span>© 2026 Brain Rot Meter · Built by <a href="https://github.com/ramascript" target="_blank" rel="noopener" style="color: var(--accent); font-weight: 600;">Ramanand Kumar (RamaScript)</a></span>
         <span>•</span>
